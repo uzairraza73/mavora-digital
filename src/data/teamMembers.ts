@@ -1,0 +1,65 @@
+export const teamMembers = [
+  {
+    slug: 'taha-yaseen',
+    name: 'Taha Yaseen',
+    initials: 'TY',
+    color: '#d6f345',
+    role: 'CEO & Co-founder',
+    roleShort: 'Social Media Management · Ads Manager · Graphic Designing · Video Editing',
+    bio: 'Visionary leader and Co-founder of Mavora Digital, Taha drives the agency\'s growth through expert Social Media Management, high-performance Meta Ads, compelling Graphic Designing, and cinematic Video Editing. His multidisciplinary skill set empowers brands to connect, engage, and scale.',
+    skills: ['Social Media Management', 'Meta Ads', 'Graphic Designing', 'Video Editing', 'Content Strategy', 'Brand Growth'],
+    socials: {
+      linkedin: '',
+      instagram: 'https://www.instagram.com/mavoradigital',
+      whatsapp: 'https://wa.me/923266572559',
+      facebook: 'https://www.facebook.com/mavoradigital'
+    },
+    image: '/taha.png',
+  },
+  {
+    slug: 'muhammad-uzair-raza',
+    name: 'Muhammad Uzair Raza',
+    initials: 'UR',
+    color: '#38bdf8',
+    role: 'Website Developer & Designer, Data Analyst',
+    roleShort: 'Web Developer · Designer · Data Analyst',
+    bio: 'Highly skilled Website Developer, Designer, and Data Analyst. Uzair brings together creative web design aesthetics with robust technical development to build impactful digital experiences. His strong background in data analysis allows him to turn complex datasets into actionable business insights, driving data-driven growth for our clients.',
+    skills: ['UI/UX Designer', 'Data Analyst', 'Dashboard Creator', 'Data Visualization', 'Web Development', 'Power BI Developer'],
+    socials: {
+      linkedin: 'https://www.linkedin.com/in/muhammad-uzair-raza-data-analyst/',
+      instagram: 'https://www.instagram.com/data_analyst_u',
+      whatsapp: 'https://wa.me/923090011173',
+      facebook: ''
+    },
+    image: '/uzair.png',
+  },
+  {
+    slug: 'faizan-chaudhary',
+    name: 'Faizan Chaudhary',
+    initials: 'FC',
+    color: '#a78bfa',
+    role: 'Video Shooter / Editor',
+    roleShort: 'Video Shooterr · Editor',
+    bio: 'Professional Video Grapher and Shooter with a creative eye for capturing stunning visuals and producing high-quality video content.',
+    skills: ['Photo Shooter', 'Video Editor', 'Cinematography', 'Lighting', 'Camera Operation'],
+    socials: {
+      linkedin: 'https://www.linkedin.com/faizanchaudhare?_l=en_US',
+      instagram: 'https://www.instagram.com/faizanchaudhare',
+      facebook: 'https://www.facebook.com/faizanchaudhare',
+      whatsapp: 'https://wa.me/923003408850'
+    },
+    image: '/faizan.png',
+  },
+  {
+    slug: 'muhammad-ghaffar',
+    name: 'Muhammad Ghaffar',
+    initials: 'MG',
+    color: '#f472b6',
+    role: 'Graphic Designer',
+    roleShort: 'Graphic Designer · Branding · Visual Identity',
+    bio: 'Talented Graphic Designer with a strong passion for visual communication. Muhammad Ghaffar crafts eye-catching designs, compelling brand identities, and creative graphics that help businesses stand out and make a lasting impression.',
+    skills: ['Graphic Designer', 'Logo Design', 'Branding', 'Visual Identity', 'Adobe Illustrator', 'Photoshop', 'Social Media Graphics'],
+    socials: { linkedin: '', instagram: '', whatsapp: 'https://wa.me/923286694001', facebook: '' },
+    image: '/ghaffar.png',
+  },
+];

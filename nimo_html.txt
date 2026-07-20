@@ -1,0 +1,2468 @@
+
+<!doctype html>
+<html lang="en-US" >
+<head>
+	<meta charset="UTF-8">
+    	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<title>Home 03 &#8211; Nimo</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Nimo &raquo; Feed" href="https://themexriver.com/wp/nimo/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Nimo &raquo; Comments Feed" href="https://themexriver.com/wp/nimo/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://themexriver.com/wp/nimo/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthemexriver.com%2Fwp%2Fnimo%2Fhome-03%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://themexriver.com/wp/nimo/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthemexriver.com%2Fwp%2Fnimo%2Fhome-03%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' media='all' />
+<link rel='stylesheet' id='custom-flaticon-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/nimo-core/assets//css/flaticon-nimo.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=10.6.2' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=10.6.2' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=10.6.2' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='elementhelper-main-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/nimo-core/assets/css/elh-element.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='nimo-fonts-css' href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&#038;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&#038;family=Mona+Sans:ital,wght@0,200..900;1,200..900&#038;family=Squada+One&#038;display&#038;display=swap' media='all' />
+<link rel='stylesheet' id='bootstrap-min-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/bootstrap.min.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='animate-min-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/animate-min.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='fontawesome-min-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/fontawesome-min.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='magnific-popup-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/magnific-popup.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='swiper-min-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/swiper.min.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='mCustomScrollbar-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/mCustomScrollbar.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='nice-select-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/nice-select.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='nimo-core-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/nimo-core.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='nimo-companion-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/nimo-companion.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='nimo-extra-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/nimo-extra.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='nimo-custom-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/nimo-custom.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='nimo-style-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/style.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='woocommerce-style-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/woocommerce/woocommerce.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='nimo-primary-color-css' href='https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/css/nimo-custom.css?ver=7.0' media='all' />
+<style id="nimo-primary-color-inline-css">
+
+            :root {
+                --nm-clr-pr-1: #d6f345;
+                --nm-clr-pr-2: #005aff;
+                --nm-clr-pr-3: #DC3DF1;
+                --nm-clr-sd-3: #3558FE;
+            }
+        
+
+            :root {
+                --nm-clr-gd-1: linear-gradient( 62deg, #3adfcc 0%, #3943c1 100%);
+            }
+        
+
+            :root {
+                --nm-clr-gd-3: linear-gradient( 130deg, #e35ac0 21%, #5d6ecb 58%, #6fb4cc 100%);
+            }
+        
+/*# sourceURL=nimo-primary-color-inline-css */
+</style>
+<link rel='stylesheet' id='elementor-icons-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.48.0' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.0.2' media='all' />
+<link rel='stylesheet' id='elementor-post-6-css' href='https://themexriver.com/wp/nimo/wp-content/uploads/elementor/css/post-6.css?ver=1779353886' media='all' />
+<link rel='stylesheet' id='elementor-post-1416-css' href='https://themexriver.com/wp/nimo/wp-content/uploads/elementor/css/post-1416.css?ver=1779355309' media='all' />
+<link rel='stylesheet' id='elementor-gf-roboto-css' href='https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<link rel='stylesheet' id='elementor-gf-robotoslab-css' href='https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<link rel='stylesheet' id='elementor-icons-shared-2-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/nimo-core/assets/css/flaticon-nimo.css?ver=1781694545' media='all' />
+<link rel='stylesheet' id='elementor-icons-element-helper-flaticon-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/nimo-core/assets/css/flaticon-nimo.css?ver=1781694545' media='all' />
+<script id="jquery-core-js" src="https://themexriver.com/wp/nimo/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://themexriver.com/wp/nimo/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.6.2"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp/nimo/wp-admin/admin-ajax.php","wc_ajax_url":"/wp/nimo/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://themexriver.com/wp/nimo/cart/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wc-add-to-cart-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.6.2"></script>
+<script data-wp-strategy="defer" defer id="wc-js-cookie-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.10.6.2"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp/nimo/wp-admin/admin-ajax.php","wc_ajax_url":"/wp/nimo/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="woocommerce-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.6.2"></script>
+<link rel="https://api.w.org/" href="https://themexriver.com/wp/nimo/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://themexriver.com/wp/nimo/wp-json/wp/v2/pages/1416" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://themexriver.com/wp/nimo/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.0" />
+<meta name="generator" content="WooCommerce 10.6.2" />
+<link rel="canonical" href="https://themexriver.com/wp/nimo/home-03/" />
+<link rel='shortlink' href='https://themexriver.com/wp/nimo/?p=1416' />
+<style>
+        .nm-breadcrumb-list a::after {
+            background-image: url(https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/img/breadcrumb/icon.svg) !important; background-size: contain !important;
+        }
+    </style>	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="generator" content="Elementor 4.0.2; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<style type="text/css">.tx-header .tx-logo img{max-width:142px;}</style><link rel="icon" href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/cropped-favicon-1-32x32.webp" sizes="32x32" />
+<link rel="icon" href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/cropped-favicon-1-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/cropped-favicon-1-180x180.webp" />
+<meta name="msapplication-TileImage" content="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/cropped-favicon-1-270x270.webp" />
+<style id="wp-custom-css">
+.dropdown-menu i {
+    display: none;
+}
+</style>
+</head>
+
+<body class="wp-singular page-template page-template-elementor_header_footer page page-id-1416 wp-embed-responsive wp-theme-nimo theme-nimo woocommerce-no-js no-sidebar elementor-default elementor-template-full-width elementor-kit-6 elementor-page elementor-page-1416">
+
+<div class="page-wrapper main-wrapper">
+
+    <!-- preloader start -->
+        <div class="nm-preloader">
+                <div class="nm-preloader-logo">
+            <img src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/img/logo/logo-3.webp"
+            alt="Home 03">
+        </div>
+                <div class="wa-fix">
+                        <span class="nm-preloader-text">
+                Nimo            </span>
+                    </div>
+    </div>
+        <!-- preloader end -->
+
+    <!-- back-to-top-button-start -->
+        <div class="wa-back-to-top wa_backToTop">
+        <i class="fa-solid fa-angle-up"></i>
+    </div>
+        <!-- back-to-top-button-end -->
+
+    <div class="wa-overly"></div>
+
+    <!-- header start -->
+    											<div data-elementor-type="wp-post" data-elementor-id="1509" class="elementor elementor-1509">
+				<div class="elementor-element elementor-element-b26be28 e-con-full e-flex e-con e-parent" data-id="b26be28" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-3402060 elementor-widget elementor-widget-tx_headers elh-el tx_headers" data-id="3402060" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_3&quot;}" data-widget_type="tx_headers.default">
+				<div class="elementor-widget-container">
+					<header class="nm-header-3-area tx-header txa_sticky_header">
+    <div class="container nm-container-2">
+        <div class="nm-header-3-wrap">
+
+                        <a href="https://themexriver.com/wp/nimo/"
+            aria-label="logo-4" class="tx-logo nm-header-3-logo">
+                <img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/logo-4.webp"
+                alt="logo-4">
+            </a>
+            
+                        <nav class="nm-main-navigation has-header-3  d-none d-xl-block">
+                <div class="bg-line-clr"></div>
+                <div class="menu-main-menu-container"><ul id="main-nav" class="nav navbar-nav btn-split-right"><li id="menu-item-1486" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-ancestor current_page_ancestor dropdown menu-item-1486"><a href="https://themexriver.com/wp/nimo/">Home<i class="fa-solid fa-angles-down"></i></a>
+<ul class="dropdown-menu">
+	<li id="menu-item-1857" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent dropdown menu-item-1857"><a href="#0">Multipage<i class="fa-solid fa-angles-down"></i></a>
+	<ul class="dropdown-menu">
+		<li id="menu-item-1489" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1489"><a href="https://themexriver.com/wp/nimo/">Home 01</a></li>
+		<li id="menu-item-1487" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1487"><a href="https://themexriver.com/wp/nimo/home-02/">Home 02</a></li>
+		<li id="menu-item-1488" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1416 current_page_item menu-item-1488"><a href="https://themexriver.com/wp/nimo/home-03/" aria-current="page">Home 03</a></li>
+		<li id="menu-item-2084" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2084"><a href="https://themexriver.com/wp/nimo/home-04/">Home 04</a></li>
+		<li id="menu-item-2442" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2442"><a href="https://themexriver.com/wp/nimo/home-05/">Home 05</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1858" class="menu-item menu-item-type-custom menu-item-object-custom dropdown menu-item-1858"><a href="#0">Onepage<i class="fa-solid fa-angles-down"></i></a>
+	<ul class="dropdown-menu">
+		<li id="menu-item-1861" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1861"><a href="https://themexriver.com/wp/nimo/home-01-onepage/">Home 01 Onepage</a></li>
+		<li id="menu-item-1860" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1860"><a href="https://themexriver.com/wp/nimo/home-02-onepage/">Home 02 Onepage</a></li>
+		<li id="menu-item-1859" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1859"><a href="https://themexriver.com/wp/nimo/home-03-onepage/">Home 03 Onepage</a></li>
+		<li id="menu-item-2083" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2083"><a href="https://themexriver.com/wp/nimo/home-04-onepage/">Home 04 Onepage</a></li>
+		<li id="menu-item-2441" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2441"><a href="https://themexriver.com/wp/nimo/home-05-onepage/">Home 05 Onepage</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-1467" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1467"><a href="https://themexriver.com/wp/nimo/about-us/">About Us</a></li>
+<li id="menu-item-1478" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1478"><a href="https://themexriver.com/wp/nimo/our-services/">Services<i class="fa-solid fa-angles-down"></i></a>
+<ul class="dropdown-menu">
+	<li id="menu-item-1491" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1491"><a href="https://themexriver.com/wp/nimo/our-services/">Services</a></li>
+	<li id="menu-item-1490" class="menu-item menu-item-type-post_type menu-item-object-services menu-item-1490"><a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/">Service Details</a></li>
+</ul>
+</li>
+<li id="menu-item-1494" class="menu-item menu-item-type-custom menu-item-object-custom dropdown menu-item-1494"><a href="#0">Pages<i class="fa-solid fa-angles-down"></i></a>
+<ul class="dropdown-menu">
+	<li id="menu-item-1479" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1479"><a href="https://themexriver.com/wp/nimo/our-team/">Team<i class="fa-solid fa-angles-down"></i></a>
+	<ul class="dropdown-menu">
+		<li id="menu-item-1493" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1493"><a href="https://themexriver.com/wp/nimo/our-team/">Team</a></li>
+		<li id="menu-item-1492" class="menu-item menu-item-type-post_type menu-item-object-teams menu-item-1492"><a href="https://themexriver.com/wp/nimo/teams/alfred-noble/">Alfred Noble</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1482" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1482"><a href="https://themexriver.com/wp/nimo/shop/">Shop<i class="fa-solid fa-angles-down"></i></a>
+	<ul class="dropdown-menu">
+		<li id="menu-item-1802" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1802"><a href="https://themexriver.com/wp/nimo/shop/">Shop</a></li>
+		<li id="menu-item-1803" class="menu-item menu-item-type-post_type menu-item-object-product menu-item-1803"><a href="https://themexriver.com/wp/nimo/product/jeans-pant/">Shop Details</a></li>
+		<li id="menu-item-1469" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1469"><a href="https://themexriver.com/wp/nimo/cart/">Cart</a></li>
+		<li id="menu-item-1470" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1470"><a href="https://themexriver.com/wp/nimo/checkout/">Checkout</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1468" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1468"><a href="https://themexriver.com/wp/nimo/blog/">Blog<i class="fa-solid fa-angles-down"></i></a>
+	<ul class="dropdown-menu">
+		<li id="menu-item-1496" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1496"><a href="https://themexriver.com/wp/nimo/blog/">Blog</a></li>
+		<li id="menu-item-1495" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-1495"><a href="https://themexriver.com/wp/nimo/get-the-most-out-og-the-creativity/">Blog Details</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1480" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1480"><a href="https://themexriver.com/wp/nimo/price-page/">Price Page</a></li>
+	<li id="menu-item-1473" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1473"><a href="https://themexriver.com/wp/nimo/faqs-page/">FAQs page</a></li>
+	<li id="menu-item-1471" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1471"><a href="https://themexriver.com/wp/nimo/choose-us/">Choose Us</a></li>
+	<li id="menu-item-1484" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1484"><a href="https://themexriver.com/wp/nimo/work-process/">Work Process</a></li>
+	<li id="menu-item-1483" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1483"><a href="https://themexriver.com/wp/nimo/testimonial/">Testimonial</a></li>
+</ul>
+</li>
+<li id="menu-item-1472" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1472"><a href="https://themexriver.com/wp/nimo/contact/">Contact</a></li>
+</ul></div>            </nav>
+            
+            <!-- action-link -->
+            <div class="nm-header-3-action-link">
+
+                                <a href="https://themexriver.com/wp/nimo/contact/"
+                target="_self"
+                rel=""
+                aria-label="Contact Us" class="nm-pr-btn-2 has-v3">
+                                        <span class="icon">
+                        <i aria-hidden="true" class="fas fa-angle-right"></i>                        <i aria-hidden="true" class="fas fa-angle-right"></i>                    </span>
+                    
+                                        <span class="text"
+                    data-back="Contact Us"
+                    data-front="Contact Us">
+                    </span>
+                                    </a>
+                
+                                <button type="button" aria-label="name" class="nm-offcanvas-btn-1 offcanvas_toggle d-inline-flex d-xl-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                            </div>
+        </div>
+    </div>
+</header>
+
+ <div class="wa-offcanvas-area offcanvas_box_active lenis lenis-smooth">
+    <div class="wa-offcanvas-wrap ">
+        <div class="wa-offcanvas-top">
+                        <a href="https://themexriver.com/wp/nimo/" aria-label="Email" class="wa-offcanvas-top-logo">
+                <img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/logo-4.webp" alt="">
+            </a>
+            
+            <!-- close-btn -->
+            <button class="wa-offcanvas-close offcanvas_box_close" aria-label="name">
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+
+        <!-- mobile-menu-list -->
+                <nav class="mobile-main-navigation mb-50 d-block d-lg-none">
+            <div class="menu-main-menu-container"><ul id="m-main-nav" class="nav navbar-nav clearfix list-unstyled"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-ancestor current_page_ancestor dropdown menu-item-1486"><a href="https://themexriver.com/wp/nimo/">Home</a>
+<ul class="dropdown-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent dropdown menu-item-1857"><a href="#0">Multipage</a>
+	<ul class="dropdown-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1489"><a href="https://themexriver.com/wp/nimo/">Home 01</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1487"><a href="https://themexriver.com/wp/nimo/home-02/">Home 02</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1416 current_page_item menu-item-1488"><a href="https://themexriver.com/wp/nimo/home-03/" aria-current="page">Home 03</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2084"><a href="https://themexriver.com/wp/nimo/home-04/">Home 04</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2442"><a href="https://themexriver.com/wp/nimo/home-05/">Home 05</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom dropdown menu-item-1858"><a href="#0">Onepage</a>
+	<ul class="dropdown-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1861"><a href="https://themexriver.com/wp/nimo/home-01-onepage/">Home 01 Onepage</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1860"><a href="https://themexriver.com/wp/nimo/home-02-onepage/">Home 02 Onepage</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1859"><a href="https://themexriver.com/wp/nimo/home-03-onepage/">Home 03 Onepage</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2083"><a href="https://themexriver.com/wp/nimo/home-04-onepage/">Home 04 Onepage</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2441"><a href="https://themexriver.com/wp/nimo/home-05-onepage/">Home 05 Onepage</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1467"><a href="https://themexriver.com/wp/nimo/about-us/">About Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1478"><a href="https://themexriver.com/wp/nimo/our-services/">Services</a>
+<ul class="dropdown-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1491"><a href="https://themexriver.com/wp/nimo/our-services/">Services</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-services menu-item-1490"><a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/">Service Details</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom dropdown menu-item-1494"><a href="#0">Pages</a>
+<ul class="dropdown-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1479"><a href="https://themexriver.com/wp/nimo/our-team/">Team</a>
+	<ul class="dropdown-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1493"><a href="https://themexriver.com/wp/nimo/our-team/">Team</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-teams menu-item-1492"><a href="https://themexriver.com/wp/nimo/teams/alfred-noble/">Alfred Noble</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1482"><a href="https://themexriver.com/wp/nimo/shop/">Shop</a>
+	<ul class="dropdown-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1802"><a href="https://themexriver.com/wp/nimo/shop/">Shop</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-product menu-item-1803"><a href="https://themexriver.com/wp/nimo/product/jeans-pant/">Shop Details</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1469"><a href="https://themexriver.com/wp/nimo/cart/">Cart</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1470"><a href="https://themexriver.com/wp/nimo/checkout/">Checkout</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-1468"><a href="https://themexriver.com/wp/nimo/blog/">Blog</a>
+	<ul class="dropdown-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1496"><a href="https://themexriver.com/wp/nimo/blog/">Blog</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-1495"><a href="https://themexriver.com/wp/nimo/get-the-most-out-og-the-creativity/">Blog Details</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1480"><a href="https://themexriver.com/wp/nimo/price-page/">Price Page</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1473"><a href="https://themexriver.com/wp/nimo/faqs-page/">FAQs page</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1471"><a href="https://themexriver.com/wp/nimo/choose-us/">Choose Us</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1484"><a href="https://themexriver.com/wp/nimo/work-process/">Work Process</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1483"><a href="https://themexriver.com/wp/nimo/testimonial/">Testimonial</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1472"><a href="https://themexriver.com/wp/nimo/contact/">Contact</a></li>
+</ul></div>        </nav>
+        
+                <div class="wa-offcanvas-gallery">
+                        <h6 class="wa-offcanvas-gallery-title nm-h-1 ">Stay Inspired with Instagram</h6>
+            
+            <div class="wa-offcanvas-gallery-grid">
+                                <a href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-1.webp" aria-label=""
+                    class="popup-img wa-offcanvas-gallery-item wa-img-cover wa-fix">
+                    <img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-1.webp" alt="">
+                </a>
+                                <a href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-2.webp" aria-label=""
+                    class="popup-img wa-offcanvas-gallery-item wa-img-cover wa-fix">
+                    <img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-2.webp" alt="">
+                </a>
+                                <a href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-3.webp" aria-label=""
+                    class="popup-img wa-offcanvas-gallery-item wa-img-cover wa-fix">
+                    <img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-3.webp" alt="">
+                </a>
+                                <a href="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-4.webp" aria-label=""
+                    class="popup-img wa-offcanvas-gallery-item wa-img-cover wa-fix">
+                    <img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-img-4.webp" alt="">
+                </a>
+                            </div>
+        </div>
+        
+        <!-- social -->
+        <div class="wa-offcanvas-social">
+                        <h6 class="wa-offcanvas-social-title nm-h-1 ">
+                We're on social media:            </h6>
+            
+                        <div class="wa-offcanvas-social-flex d-flex flex-wrap">
+                                <a class="wa-offcanvas-social-link" href="#"
+                target="_self"
+                rel=""
+                aria-label="name">
+                    <i aria-hidden="true" class="fab fa-linkedin-in"></i>                </a>
+                                <a class="wa-offcanvas-social-link" href="#"
+                target="_self"
+                rel=""
+                aria-label="name">
+                    <i aria-hidden="true" class="fab fa-facebook-f"></i>                </a>
+                                <a class="wa-offcanvas-social-link" href="#"
+                target="_self"
+                rel=""
+                aria-label="name">
+                    <i aria-hidden="true" class="fab fa-x-twitter"></i>                </a>
+                                <a class="wa-offcanvas-social-link" href="#"
+                target="_self"
+                rel=""
+                aria-label="name">
+                    <i aria-hidden="true" class="fab fa-instagram"></i>                </a>
+                            </div>
+                    </div>
+    </div>
+</div>				</div>
+				</div>
+				</div>
+				</div>
+						    <!-- header end -->
+
+    <!-- wrapper-box start -->
+    		<div data-elementor-type="wp-page" data-elementor-id="1416" class="elementor elementor-1416">
+				<div class="elementor-element elementor-element-82ec794 e-con-full e-flex e-con e-parent" data-id="82ec794" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-773207f elementor-widget elementor-widget-tx_hero_section elh-el tx_hero_section" data-id="773207f" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_3&quot;}" data-widget_type="tx_hero_section.default">
+				<div class="elementor-widget-container">
+					<section class="nm-hero-3-area wa-p-relative wa_add_class">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+        <div class="nm-hero-3-bg-img wa-img-cover wa-fix">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h3-bg-img-1-scaled.webp" alt="h3-bg-img-1">
+    </div>
+    
+        <div class="nm-hero-3-bg-texture">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/a2-bg-shape-1.webp" alt="a2-bg-shape-1">
+    </div>
+    
+        <div class="nm-hero-3-bg-shape">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h3-3D-shape.webp" alt="h3-3D-shape">
+    </div>
+    
+    <div class="nm-hero-3-bg-clr-masking">
+        <div class="nm-hero-3-bg-clr"></div>
+    </div>
+
+
+    <div class="container nm-container-2">
+        <div class="nm-hero-3-content">
+
+            <!-- partner -->
+            <div class="nm-hero-3-partner">
+                                <p class="nm-p-1 title">Top Rated Digital Agency</p>
+                
+                                <div class="nm-hero-3-partner-logo">
+                                        <div class="single-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                    </div>
+                                        <div class="single-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                    </div>
+                                        <div class="single-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                    </div>
+                                    </div>
+                
+                                <div class="leaf-icon">
+                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h3-leaf-1.webp" alt="h3-leaf-1">
+                </div>
+                
+                                <div class="leaf-icon has-2">
+                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h3-leaf-2.webp" alt="h3-leaf-2">
+                </div>
+                            </div>
+
+            <!-- title -->
+            <h1 class="nm-h-2 nm-hero-3-title has-ani cd-headline clip tx-bigTitle">
+                We help brands stand our with 
+                                <span class="cd-words-wrapper single-headline">
+                                        <b class="is-visible">
+                        Design                    </b>
+                                        <b class="">
+                        Marketing                    </b>
+                                        <b class="">
+                        Consulting                    </b>
+                                    </span>
+                            </h1>
+
+                        <p class="nm-p-1 nm-hero-3-disc">We help brands stand out by combining strategy-led design with impactful marketing. Our creative approach ensures your goals. Ask ChatGPT</p>
+            
+            <div class="inner-div">
+                                <div class="btn-wrap">
+                    <a href="https://themexriver.com/wp/nimo/testimonial/"
+                    target="_self"
+                    rel=""
+                    aria-label="All Reviews" class="nm-pr-btn-2 has-v3">
+                                                <span class="icon">
+                            <i aria-hidden="true" class="fas fa-angle-right"></i>                            <i aria-hidden="true" class="fas fa-angle-right"></i>                        </span>
+                        
+                                                <span class="text"
+                            data-back="All Reviews"
+                            data-front="All Reviews">
+                        </span>
+                                            </a>
+                </div>
+                
+                                <div class="nm-hero-3-author">
+                    <div class="nm-choose-1-author wa_add_class active">
+                                                    <div class="author-img wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-2.webp" alt="">
+                        </div>
+                                                <div class="author-img wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-3.webp" alt="">
+                        </div>
+                                                <div class="author-img wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-4.webp" alt="">
+                        </div>
+                        
+                    </div>
+
+                                        <p class="nm-p-1 author-disc">
+                        Join <b>12,135+</b> other loving customers                    </p>
+                                    </div>
+                            </div>
+        </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-0622977 e-con-full e-flex e-con e-parent" data-id="0622977" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cfd2acc elementor-widget elementor-widget-tx_about elh-el tx_about" data-id="cfd2acc" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_2&quot;,&quot;choose_heading_style&quot;:&quot;style_1&quot;}" data-widget_type="tx_about.default">
+				<div class="elementor-widget-container">
+					<section class="nm-about-2-area pt-115 pb-50 wa-fix wa-p-relative home-2-bg-clr tx-section">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+        <div class="nm-about-2-bg-shape-1">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-3.png" alt="s2-3d-shape-3">
+    </div>
+    
+
+        <div class="nm-about-2-bg-shape-2">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/a2-bg-shape-1.webp" alt="a2-bg-shape-1">
+    </div>
+    
+
+    <div class="container nm-container-2">
+        <div class="nm-about-2-wrap" >
+
+            <!-- left -->
+            <div class="nm-about-2-img wa-fix wa-img-cover wa-p-relative">
+                                <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/a3-img-1.webp" alt="a3-img-1">
+                
+                                <div class="nm-about-2-img-logo">
+                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/a2-logo-favicon.webp" alt="a2-logo-favicon">
+                </div>
+                
+                                <div class="nm-about-2-img-marquee wa_marquee_left">
+                    <div class="nm-about-2-testimonial">
+
+                        <!-- single-item -->
+                                                <div class="nm-about-2-testimonial-single">
+                            <div class="author-x-rating">
+                                <div class="author">
+                                                                        <div class="author-img wa-fix wa-img-cover">
+                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-1.webp" alt="t1-author-1">
+                                    </div>
+                                    
+                                                                        <h4 class="nm-h-1 author-name">
+                                        Mina Rojar                                    </h4>
+                                                                    </div>
+
+                                                                <div class="rating-icon">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>                                </div>
+                                                            </div>
+
+                                                        <p class="nm-p-1 comment">"Nimo boosted our online sales within weeks. Truly impressive!"</p>
+                                                    </div>
+                                                <div class="nm-about-2-testimonial-single">
+                            <div class="author-x-rating">
+                                <div class="author">
+                                                                        <div class="author-img wa-fix wa-img-cover">
+                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-2.webp" alt="t1-author-2">
+                                    </div>
+                                    
+                                                                        <h4 class="nm-h-1 author-name">
+                                        Monder Rivo                                    </h4>
+                                                                    </div>
+
+                                                                <div class="rating-icon">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>                                </div>
+                                                            </div>
+
+                                                        <p class="nm-p-1 comment">"From SEO to ads, everything was smooth and effective."</p>
+                                                    </div>
+                                                <div class="nm-about-2-testimonial-single">
+                            <div class="author-x-rating">
+                                <div class="author">
+                                                                        <div class="author-img wa-fix wa-img-cover">
+                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-2.webp" alt="t1-author-2">
+                                    </div>
+                                    
+                                                                        <h4 class="nm-h-1 author-name">
+                                        John Rando                                    </h4>
+                                                                    </div>
+
+                                                                <div class="rating-icon">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>                                </div>
+                                                            </div>
+
+                                                        <p class="nm-p-1 comment">"Nimo boosted our online sales within weeks. Truly impressive!"</p>
+                                                    </div>
+                                            </div>
+                </div>
+                            </div>
+
+            <!-- right -->
+            <div class="nm-about-2-right wa-fix">
+
+                <!-- section-title -->
+                <div class="nm-about-2-sec-title mb-35">
+                                        <h6 class="nm-subtitle-2">
+                                                <span class="icon has-h3-gd-text">
+                            <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                        </span>
+                                                <span class="text">01. About us</span>
+                        <span class="line"></span>
+                    </h6>
+                                        <h2 class="tx-title nm-sec-title-2 wa_bg_position">Nimo Digital is a creative driven digital marketing agency.</h2>                </div>
+
+                                <p class="nm-about-2-disc nm-p-1">
+                    <span class="wow fadeInUp2 tx-description">We are helping brands grow through smart strategy, compelling content, and performance-focused campaigns. From social media to SEO, we craft tailored solutions that deliver real results.</span>
+                </p>
+                
+                                <div class="nm-about-2-right-inner-div has-about-3">
+                                        <div class="nm-about-1-author wow fadeInUp2">
+                        <div class="nm-about-1-author-img wa-fix wa_add_class">
+                                                        <div class="img-shape-1"></div>
+                            <div class="img-shape-2"></div>
+                            <div class="img-shape-3"></div>
+                                                                                    <div class="main-img wa-fix">
+                                <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-1.webp" alt="t1-author-1">
+                            </div>
+                                                    </div>
+                        <div class="nm-about-1-author-content">
+                                                        <h5 class="nm-h-1 author-name">
+                                <a href="https://themexriver.com/wp/nimo/teams/alfred-noble/"
+                                target="_self"
+                                rel=""
+                                aria-label="Arnold Vain">
+                                    Arnold Vain                                </a>
+                            </h5>
+                            
+                                                        <p class="nm-p-1 author-dg">
+                                Founder &amp; CEO                            </p>
+                            
+                                                        <div class="author-social">
+                                                                <a class="link-elm" href="#"
+                                target="_self"
+                                rel="" aria-label="name">
+                                    <i aria-hidden="true" class="fab fa-x-twitter"></i>                                </a>
+                                                                <a class="link-elm" href="#"
+                                target="_self"
+                                rel="" aria-label="name">
+                                    <i aria-hidden="true" class="flaticon flaticon-instagram-1"></i>                                </a>
+                                                                <a class="link-elm" href="#"
+                                target="_self"
+                                rel="" aria-label="name">
+                                    <i aria-hidden="true" class="flaticon flaticon-linkedin"></i>                                </a>
+                                                            </div>
+                                                    </div>
+                    </div>
+                    
+                    <div class="inner-div-line"></div>
+
+                                        <div class="nm-about-2-skill wow fadeInUp2">
+
+                                                <div class="nm-about-2-skill-single">
+                            <h4 class="nm-h-1 title">
+                                                                <span class="text">Digital Marketing</span>
+                                
+                                                                <span class="number">95%</span>
+                                                            </h4>
+                                                        <div class="progress-line">
+                                <div class="progress-line-fill wa_add_class"
+                                style="width: 95%;"></div>
+                            </div>
+                                                    </div>
+                                                <div class="nm-about-2-skill-single">
+                            <h4 class="nm-h-1 title">
+                                                                <span class="text">SEO</span>
+                                
+                                                                <span class="number">98%</span>
+                                                            </h4>
+                                                        <div class="progress-line">
+                                <div class="progress-line-fill wa_add_class"
+                                style="width: 98%;"></div>
+                            </div>
+                                                    </div>
+                        
+                    </div>
+                                        <div class="bg-shadow"></div>
+                </div>
+                
+                <!-- partner -->
+                <div class="nm-about-2-partner mt-40">
+                                        <p class="nm-about-2-partner-title nm-p-1">Trusted by the biggest brand worldwide</p>
+                                                            <div class="nm-partner-1-logo-mask wa-fix">
+                        <div class="nm-partner-1-logo-marquee wa_marquee_left">
+                            <div class="nm-partner-1-logo-wrap">
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-5.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-5.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-5.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-2.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-2.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-2.webp" alt="">
+                                </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-3e3a119 e-con-full e-flex e-con e-parent" data-id="3e3a119" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-11dcf2d elementor-widget elementor-widget-tx_service_section elh-el tx_service_section" data-id="11dcf2d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_4&quot;}" data-widget_type="tx_service_section.default">
+				<div class="elementor-widget-container">
+					<section class="nm-services-2-area pt-40 pb-115 wa-p-relative home-2-bg-clr tx-section">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+        <div class="nm-services-2-bg-shape-1">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-1.webp" alt="s2-3d-shape-1">
+    </div>
+    
+        <div class="nm-services-2-bg-shape-2">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-2.webp" alt="s2-3d-shape-2">
+    </div>
+    
+        <div class="nm-services-2-bg-shape-3">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-3.png" alt="s2-3d-shape-3">
+    </div>
+    
+    <div class="container nm-container-2">
+
+        <!-- section-title -->
+        <div class="nm-services-2-sec-title mb-35">
+                        <h6 class="nm-subtitle-2">
+                                <span class="icon has-h3-gd-text">
+                    <i aria-hidden="true" class="flaticon-asterisk-1"></i>                </span>
+                                <span class="text">02. Services</span>
+                <span class="line"></span>
+            </h6>
+                        <h2 class="tx-title nm-sec-title-2 wa_bg_position">Nimo offer a full suite of digital services</h2>        </div>
+
+        <div class="nm-services-2-wrap-height s2_card_trigger">
+            <div class="nm-services-2-wrap-pin">
+                <div class="nm-services-2-wrap ">
+                                        <div class="nm-services-2-card s2_card_trigger_elm">
+                        <!-- content -->
+                        <div class="card-content">
+                                                        <h3 class="nm-h-2 card-title">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                    target="_self"
+                                    rel=""
+                                    aria-label="1. Social Media Marketing">
+                                    1. Social Media Marketing                                     <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                                </a>
+                            </h3>
+                            
+                                                        <p class="nm-p-1 card-disc">We help brands grow, engage, and convert
+                                            audiences across all major social platforms
+                                            through strategic content.</p>
+                            
+                                                        <ul class="wa-ul card-features">
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Social Media Strategy Development                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Trend &amp; Hashtag Research                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Platform Management                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Performance Monitoring &amp; Reporting                                </li>
+                                                            </ul>
+                            
+                                                        <div class="btn-wrap">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                    target="_self"
+                                    rel=""
+                                    aria-label="Read More"
+                                    class="nm-pr-btn-2 has-v3">
+                                                                        <span class="icon">
+                                        <i aria-hidden="true" class="fas fa-angle-right"></i>                                        <i aria-hidden="true" class="fas fa-angle-right"></i>                                    </span>
+                                                                        <span class="text"
+                                        data-back="Read More"
+                                        data-front="Read More">
+                                    </span>
+                                </a>
+                            </div>
+                                                    </div>
+
+                        <!-- img -->
+                                                <div class="card-img wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-img-1.webp" alt="s2-img-1">
+                        </div>
+                                            </div>
+                                         <div class="nm-services-2-card s2_card_trigger_elm">
+                        <!-- content -->
+                        <div class="card-content">
+                                                        <h3 class="nm-h-2 card-title">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                    target="_self"
+                                    rel=""
+                                    aria-label="2. Paid Advertising (PPC)">
+                                    2. Paid Advertising (PPC)                                     <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                                </a>
+                            </h3>
+                            
+                                                        <p class="nm-p-1 card-disc">We create data-driven ad campaigns that attract the right audience, increase conversions, and maximize return on investment across multiple platforms.</p>
+                            
+                                                        <ul class="wa-ul card-features">
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Facebook &amp; Instagram Ads setup                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Google Ads (Search, Display, YouTube)                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    LinkedIn &amp; TikTok Ads                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Retargeting campaigns                                </li>
+                                                            </ul>
+                            
+                                                        <div class="btn-wrap">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                    target="_self"
+                                    rel=""
+                                    aria-label="Read More"
+                                    class="nm-pr-btn-2 has-v3">
+                                                                        <span class="icon">
+                                        <i aria-hidden="true" class="fas fa-angle-right"></i>                                        <i aria-hidden="true" class="fas fa-angle-right"></i>                                    </span>
+                                                                        <span class="text"
+                                        data-back="Read More"
+                                        data-front="Read More">
+                                    </span>
+                                </a>
+                            </div>
+                                                    </div>
+
+                        <!-- img -->
+                                                <div class="card-img wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-img-2.webp" alt="s2-img-2">
+                        </div>
+                                            </div>
+                                         <div class="nm-services-2-card s2_card_trigger_elm">
+                        <!-- content -->
+                        <div class="card-content">
+                                                        <h3 class="nm-h-2 card-title">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                    target="_self"
+                                    rel=""
+                                    aria-label="3. Content Creation &amp; Branding">
+                                    3. Content Creation &amp; Branding                                     <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                                </a>
+                            </h3>
+                            
+                                                        <p class="nm-p-1 card-disc">We craft visually engaging content and cohesive brand identities that tell your story.</p>
+                            
+                                                        <ul class="wa-ul card-features">
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Graphic Design for Social Media &amp; Ads                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Short-Form Video Production                                </li>
+                                                                <li class="nm-p-1">
+                                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                                    Logo &amp; Visual Identity Design                                </li>
+                                                            </ul>
+                            
+                                                        <div class="btn-wrap">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                    target="_self"
+                                    rel=""
+                                    aria-label="Read More"
+                                    class="nm-pr-btn-2 has-v3">
+                                                                        <span class="icon">
+                                        <i aria-hidden="true" class="fas fa-angle-right"></i>                                        <i aria-hidden="true" class="fas fa-angle-right"></i>                                    </span>
+                                                                        <span class="text"
+                                        data-back="Read More"
+                                        data-front="Read More">
+                                    </span>
+                                </a>
+                            </div>
+                                                    </div>
+
+                        <!-- img -->
+                                                <div class="card-img wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-img-3.webp" alt="s2-img-3">
+                        </div>
+                                            </div>
+                     
+                </div>
+            </div>
+        </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-d20b4f7 e-con-full e-flex e-con e-parent" data-id="d20b4f7" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-f2c8b22 e-con-full e-flex e-con e-child" data-id="f2c8b22" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0febc59 elementor-widget elementor-widget-tx_cta elh-el tx_cta" data-id="0febc59" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_1&quot;}" data-widget_type="tx_cta.default">
+				<div class="elementor-widget-container">
+					<section class="nm-cta-2-area  wa-p-relative home-2-bg-clr tx-section">
+        <div class="home-2-bg-noise"
+        data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+    <div class="nm-cta-2-wrap wa-bg-defualt wa-parallax-bg wa-p-relative" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/cta-2-bg-img-1.webp">
+        <div class="nm-cta-2-wrap-line-1"></div>
+        <div class="nm-cta-2-wrap-line-2"></div>
+        <div class="container nm-container-2">
+            <!-- content -->
+            <div class="nm-cta-2-content">
+                                <div class="nm-about-2-img-logo">
+                    <img decoding="async" class="wow flash" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/a2-logo-favicon.webp" alt="a2-logo-favicon">
+                </div>
+                                <h2 class="tx-title nm-sec-title-2 wa_bg_position">Have a project? We’re ready to help.</h2>
+                                <p class="nm-p-1 sce-disc wow fadeInUp2 tx-description">
+                    We’re eager to hear about your upcoming marketing project. Let’s
+                                connect and explore how our team can support your goals effectively.                </p>
+                
+                                <div class="btn-wrap wow fadeInUp2">
+                    <a href="https://themexriver.com/wp/nimo/contact/"
+                    target="_self"
+                    rel=""
+                    aria-label="Contact Us" class="nm-pr-btn-2 tx-button has-v3">
+                                                <span class="icon">
+                            <i aria-hidden="true" class="fas fa-angle-right"></i>                            <i aria-hidden="true" class="fas fa-angle-right"></i>                        </span>
+                        
+                                                <span class="text"
+                            data-back="Contact Us"
+                            data-front="Contact Us">
+                        </span>
+                                            </a>
+                </div>
+                            </div>
+        </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-ce99eb0 e-con-full e-flex e-con e-child" data-id="ce99eb0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0ca23be elementor-widget elementor-widget-tx_about elh-el tx_about" data-id="0ca23be" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_3&quot;,&quot;choose_heading_style&quot;:&quot;style_1&quot;}" data-widget_type="tx_about.default">
+				<div class="elementor-widget-container">
+					<section class="nm-choose-2-area pt-30 pb-160 wa-fix wa-p-relative home-2-bg-clr tx-section">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+        <div class="nm-choose-2-bg-shape-1">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-3.png" alt="s2-3d-shape-3">
+    </div>
+    
+        <div class="nm-choose-2-bg-shape-2">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-3d-shape-2.png" alt="c2-3d-shape-2">
+    </div>
+    
+    <div class="container nm-container-1">
+        <!-- section-title -->
+        <div class="nm-choose-2-sec-title mb-110">
+                                            <h6 class="nm-subtitle-2">
+                                        <span class="icon has-h3-gd-text">
+                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </span>
+                                        <span class="text">
+                        03. Why Choose Us?                    </span>
+                    <span class="line"></span>
+                </h6>
+                
+                <h2 class="tx-title nm-sec-title-2 wa_bg_position">We combine creative storytelling strategy</h2>                        </div>
+
+        <!-- wrap -->
+        <div class="nm-choose-2-wrap">
+
+            <!-- left -->
+                         <div class="nm-choose-2-left wa-p-relative">
+                                <div class="nm-choose-2-card wow fadeInUp2 has-choose-3">
+                                        <h3 class="nm-h-1 number">
+                        01                    </h3>
+                    
+                    <div class="icon-x-title">
+                                                <div class="icon">
+                                                            <i aria-hidden="true" class="flaticon flaticon-exam-results"></i>                                                    </div>
+                        
+                                                <h4 class="nm-h-2 title">
+                            <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                            target="_self"
+                            rel=""
+                            aria-label="Results-Driven Approach">
+                                Results-Driven Approach                            </a>
+                        </h4>
+                        
+                    </div>
+                                        <p class="nm-p-1 disc">We focus on strategies that don't just look good</p>
+                                    </div>
+                                <div class="nm-choose-2-card wow fadeInUp2 has-choose-3">
+                                        <h3 class="nm-h-1 number">
+                        02                    </h3>
+                    
+                    <div class="icon-x-title">
+                                                <div class="icon">
+                                                            <i aria-hidden="true" class="flaticon flaticon-customize"></i>                                                    </div>
+                        
+                                                <h4 class="nm-h-2 title">
+                            <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                            target="_self"
+                            rel=""
+                            aria-label="Customized Solutions">
+                                Customized Solutions                            </a>
+                        </h4>
+                        
+                    </div>
+                                        <p class="nm-p-1 disc">Every brand is different. We tailor every campaign.</p>
+                                    </div>
+                                <div class="nm-choose-2-card wow fadeInUp2 has-choose-3">
+                                        <h3 class="nm-h-1 number">
+                        03                    </h3>
+                    
+                    <div class="icon-x-title">
+                                                <div class="icon">
+                                                            <i aria-hidden="true" class="flaticon flaticon-follower"></i>                                                    </div>
+                        
+                                                <h4 class="nm-h-2 title">
+                            <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                            target="_self"
+                            rel=""
+                            aria-label="Full-Services Team">
+                                Full-Services Team                            </a>
+                        </h4>
+                        
+                    </div>
+                                        <p class="nm-p-1 disc">From content creation to paid ads and SEO</p>
+                                    </div>
+                            </div>
+            
+            <!-- meddle-img -->
+            <div class="nm-choose-2-img-wrap">
+                                <div class="left">
+                    <div class="nm-choose-2-img-row wa_marquee_down_top">
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover ">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-1.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover ">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-2.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover ">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-3.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover ">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-4.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover ">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-5.webp" alt="">
+                        </div>
+                                            </div>
+                </div>
+                
+                                <div class="right">
+                    <div class="nm-choose-2-img-row wa_marquee_top_down">
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-6.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-7.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-8.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-9.webp" alt="">
+                        </div>
+                                                <div class="nm-choose-2-img-single wa-fix wa-img-cover">
+                            <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-img-10.webp" alt="">
+                        </div>
+                                            </div>
+                </div>
+                
+            </div>
+
+            <!-- left -->
+                        <div class="nm-choose-2-right wa-p-relative">
+                                    <div class="nm-choose-2-card wow fadeInUp2 has-choose-3">
+                                                <h3 class="nm-h-1 number">
+                            04                        </h3>
+                        
+                        <div class="icon-x-title">
+                                                        <div class="icon">
+                                                                    <i aria-hidden="true" class="flaticon flaticon-internal"></i>                                                            </div>
+                            
+                                                        <h4 class="nm-h-2 title">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                target="_self"
+                                rel=""
+                                aria-label="Transparent Communication">
+                                    Transparent Communication                                </a>
+                            </h4>
+                            
+                        </div>
+                                                <p class="nm-p-1 disc">You're always in the loop with regular update.</p>
+                                            </div>
+                                    <div class="nm-choose-2-card wow fadeInUp2 has-choose-3">
+                                                <h3 class="nm-h-1 number">
+                            05                        </h3>
+                        
+                        <div class="icon-x-title">
+                                                        <div class="icon">
+                                                                    <i aria-hidden="true" class="flaticon flaticon-loan"></i>                                                            </div>
+                            
+                                                        <h4 class="nm-h-2 title">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                target="_self"
+                                rel=""
+                                aria-label="Affordable &amp; Scalable">
+                                    Affordable &amp; Scalable                                </a>
+                            </h4>
+                            
+                        </div>
+                                                <p class="nm-p-1 disc">Whether you're a startup or scaling enterprise</p>
+                                            </div>
+                                    <div class="nm-choose-2-card wow fadeInUp2 has-choose-3">
+                                                <h3 class="nm-h-1 number">
+                            06                        </h3>
+                        
+                        <div class="icon-x-title">
+                                                        <div class="icon">
+                                                                    <i aria-hidden="true" class="flaticon flaticon-application"></i>                                                            </div>
+                            
+                                                        <h4 class="nm-h-2 title">
+                                <a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+                                target="_self"
+                                rel=""
+                                aria-label="Client-Centric Mindset">
+                                    Client-Centric Mindset                                </a>
+                            </h4>
+                            
+                        </div>
+                                                <p class="nm-p-1 disc">Your success is our mission. We treat your brand like it’s our own.</p>
+                                            </div>
+                            </div>
+                    </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-26acb25 e-con-full e-flex e-con e-parent" data-id="26acb25" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-4f2a947 elementor-widget elementor-widget-tx_service_section elh-el tx_service_section" data-id="4f2a947" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_5&quot;}" data-widget_type="tx_service_section.default">
+				<div class="elementor-widget-container">
+					<section class="nm-portfolio-2-area wa-p-relative pt-105 pb-100 tx-section">
+		<div class="home-2-bg-noise"
+	data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+	</div>
+	
+		<h3 class="nm-portfolio-2-big-title nm-h-1 wa-fix tx-bigTitle has-portfolio-3">
+		<span class="wa_parallax_shape_3">
+			Nimo		</span>
+	</h3>
+	
+	<div class="container nm-container-2">
+		<div class="nm-portfolio-2-wrap">
+			<!-- left -->
+			<div class="nm-portfolio-2-left">
+				<div class="nm-portfolio-2-content">
+										<h6 class="nm-subtitle-2">
+						                        <span class="icon has-h3-gd-text">
+                            <i aria-hidden="true" class="flaticon-asterisk-1"></i>                        </span>
+                        						<span class="text">04. Portfolio</span>
+						<span class="line"></span>
+					</h6>
+										<h2 class="tx-title nm-sec-title-2 wa_bg_position">We've partnered with brands across industries</h2>										<p class="nm-p-1 sec-disc wow fadeInUp2 tx-description">Our portfolio showcases a diverse range of projects — from <b>high converting social media campaigns</b> and viral content to sleek websites and successful ad launches.</p>
+					
+										<div class="btn-wrap wow fadeInUp2">
+						<a href="https://themexriver.com/wp/nimo/our-services/"
+                        target="_self"
+                        rel=""
+                        aria-label="More Projects" class="nm-pr-btn-2 has-v3">
+                                                        <span class="icon wa_magnetic_btn_2_elm">
+                                <i aria-hidden="true" class="fas fa-angle-right"></i>                                <i aria-hidden="true" class="fas fa-angle-right"></i>                            </span>
+                            
+                                                        <span class="text"
+                                data-back="More Projects"
+                                data-front="More Projects">
+                            </span>
+                                                    </a>
+					</div>
+									</div>
+			</div>
+
+			<!-- right -->
+			<div class="nm-portfolio-2-right p2_sticky_trigger">
+								<div class="p2_sticky_trigger_pin">
+					<div class="nm-portfolio-2-card wa_magnetic_btn_2 p2_sticky_trigger_elm">
+						<div class="card-img wa-fix wa-img-cover wa-p-relative">
+														<img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p2-img-1.webp" alt="p2-img-1">
+							
+							<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="Glow Skin Naturals" class="card-btn">
+								<span class="wa_magnetic_btn_2_elm d-block">
+									<i aria-hidden="true" class="flaticon flaticon-eye"></i>								</span>
+							</a>
+							<h5 class="nm-h-1 item-categories">Glow Skin Naturals</h5>
+						</div>
+
+						<div class="card-content">
+							<h2 class="nm-h-2 title btn-split-right">
+								<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="Glow Skin Naturals">
+									Glow Skin Naturals								</a>
+							</h2>
+														<p class="nm-p-1 disc">
+								Increase Instagram engagement and drive traffic to website.							</p>
+							
+														<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="Glow Skin Naturals" class="item-btn nm-h-1 btn-split-right">
+								Read More							</a>
+													</div>
+					</div>
+				</div>
+								<div class="p2_sticky_trigger_pin">
+					<div class="nm-portfolio-2-card wa_magnetic_btn_2 p2_sticky_trigger_elm">
+						<div class="card-img wa-fix wa-img-cover wa-p-relative">
+														<img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p2-img-2.webp" alt="p2-img-2">
+							
+							<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="Vibe Clothing Co." class="card-btn">
+								<span class="wa_magnetic_btn_2_elm d-block">
+									<i aria-hidden="true" class="flaticon flaticon-eye"></i>								</span>
+							</a>
+							<h5 class="nm-h-1 item-categories">Vibe Clothing Co.</h5>
+						</div>
+
+						<div class="card-content">
+							<h2 class="nm-h-2 title btn-split-right">
+								<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="Vibe Clothing Co.">
+									Vibe Clothing Co.								</a>
+							</h2>
+														<p class="nm-p-1 disc">
+								Drive sales during seasonal collection launch							</p>
+							
+														<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="Vibe Clothing Co." class="item-btn nm-h-1 btn-split-right">
+								Read More							</a>
+													</div>
+					</div>
+				</div>
+								<div class="p2_sticky_trigger_pin">
+					<div class="nm-portfolio-2-card wa_magnetic_btn_2 p2_sticky_trigger_elm">
+						<div class="card-img wa-fix wa-img-cover wa-p-relative">
+														<img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p2-img-3.webp" alt="p2-img-3">
+							
+							<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="FinVista Consulting" class="card-btn">
+								<span class="wa_magnetic_btn_2_elm d-block">
+									<i aria-hidden="true" class="flaticon flaticon-eye"></i>								</span>
+							</a>
+							<h5 class="nm-h-1 item-categories">FinVista Consulting</h5>
+						</div>
+
+						<div class="card-content">
+							<h2 class="nm-h-2 title btn-split-right">
+								<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="FinVista Consulting">
+									FinVista Consulting								</a>
+							</h2>
+														<p class="nm-p-1 disc">
+								Build professional brand presence online.							</p>
+							
+														<a href="https://themexriver.com/wp/nimo/services/digital-strategy-marketing/"
+							target="_self"
+							rel=""
+							aria-label="FinVista Consulting" class="item-btn nm-h-1 btn-split-right">
+								Read More							</a>
+													</div>
+					</div>
+				</div>
+							</div>
+		</div>
+	</div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-a9ae576 e-con-full e-flex e-con e-parent" data-id="a9ae576" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-43719d5 elementor-widget elementor-widget-tx_service_section elh-el tx_service_section" data-id="43719d5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_6&quot;}" data-widget_type="tx_service_section.default">
+				<div class="elementor-widget-container">
+					<section class="nm-steps-2-area wa-p-relative pt-100 pb-100 tx-section">
+		<div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+	</div>
+	
+		<div class="nm-steps-2-bg-shape wa-img-cover">
+		<img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-bg-shape.webp" alt="s2-bg-shape">
+	</div>
+	
+		<div class="nm-steps-2-bg-3d-shape ">
+		<img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-bg-3D-shape.webp" alt="s2-bg-3D-shape">
+	</div>
+	
+	<div class="container nm-container-2">
+		<div class="nm-steps-2-max-width">
+
+			<!-- section-title-1 -->
+			<div class="nm-steps-2-sec-title-1 ">
+				<h2 class="tx-title nm-sec-title-2 wa_bg_position">The Steps</h2>								<p class="nm-p-1 sec-disc tx-description">Our Three-Step Process ensures every project is strategic, creative, and
+                                results driven — from planning to execution and ongoing optimization.</p>
+							</div>
+
+						<h6 class="nm-subtitle-2 nm-steps-2-subtitle ">
+				<span class="icon has-h3-gd-text">
+					<i aria-hidden="true" class="flaticon-asterisk-1"></i>				</span>
+				<span class="line"></span>
+			</h6>
+			
+			<!-- section-title-2 -->
+			<div class="nm-steps-2-sec-title-2 mb-90">
+								<div class="sec-video">
+					<video src="https://themexriver.com/wp/nimo/plybtn-video-1.mp4" autoplay loop muted></video>
+					<a href="https://themexriver.com/wp/nimo/plybtn-video-1.mp4" aria-label="name" class="sec-video-btn popup_video">
+						<i aria-hidden="true" class="fas fa-play"></i>					</a>
+				</div>
+				
+								<h2 class="nm-sec-title-2 wa_bg_position">We follow</h2>
+				
+								<div class="btn-wrap">
+					<a href="https://themexriver.com/wp/nimo/contact/"
+					target="_self"
+					rel=""
+					aria-label="Let&#039;s Get Start" class="nm-pr-btn-2 has-v3">
+												<span class="text"
+							data-back="Let&#039;s Get Start"
+							data-front="Let&#039;s Get Start">
+						</span>
+						
+												<span class="icon">
+							<i aria-hidden="true" class="fas fa-angle-right"></i>							<i aria-hidden="true" class="fas fa-angle-right"></i>						</span>
+											</a>
+				</div>
+				
+			</div>
+
+			<div class="nm-steps-2-wrap">
+				<!-- single-card -->
+								<div class="nm-steps-2-card wow fadeInRight2 has-steps-3">
+					<div class="steps-x-icon">
+												<h5 class="nm-h-1 steps-number">Step: 01</h5>
+						
+												<div class="card-icon">
+							<i aria-hidden="true" class="flaticon flaticon-path"></i>						</div>
+											</div>
+					<div class="padding-wrap">
+												<p class="nm-p-1 date">
+							[ 1st ] Week							<i aria-hidden="true" class="flaticon flaticon-calendar"></i>						</p>
+																		<h4 class="nm-h-2 title">Orientation</h4>
+						<div class="line"></div>
+						
+												<p class="nm-p-1 disc">We learn about your brand, goals, and audience.</p>
+						
+												<ul class="wa-ul steps-list">
+														<li class="nm-h-1">
+								<span class="number">1.</span>Briefing							</li>
+														<li class="nm-h-1">
+								<span class="number">2.</span>Debriefing							</li>
+														<li class="nm-h-1">
+								<span class="number">3.</span>Account access							</li>
+														<li class="nm-h-1">
+								<span class="number">4.</span>Project system setup							</li>
+													</ul>
+											</div>
+
+										<img decoding="async" class="bg-shape" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-mask-img.webp" alt="s2-mask-img">
+					
+										<img decoding="async" class="bg-shape-hover" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-mask-img-hover.webp" alt="s2-mask-img-hover">
+					
+				</div>
+								<div class="nm-steps-2-card wow fadeInRight2 has-steps-3">
+					<div class="steps-x-icon">
+												<h5 class="nm-h-1 steps-number">Step: 02</h5>
+						
+												<div class="card-icon">
+							<i aria-hidden="true" class="flaticon flaticon-global-research"></i>						</div>
+											</div>
+					<div class="padding-wrap">
+												<p class="nm-p-1 date">
+							[ 2st ] Week							<i aria-hidden="true" class="flaticon flaticon-calendar"></i>						</p>
+																		<h4 class="nm-h-2 title">Explore</h4>
+						<div class="line"></div>
+						
+												<p class="nm-p-1 disc">We learn about your brand, goals, and audience.</p>
+						
+												<ul class="wa-ul steps-list">
+														<li class="nm-h-1">
+								<span class="number">5.</span>Website audit							</li>
+														<li class="nm-h-1">
+								<span class="number">6.</span>Advertising audit							</li>
+														<li class="nm-h-1">
+								<span class="number">7.</span>Competitor analysis							</li>
+														<li class="nm-h-1">
+								<span class="number">8.</span>Campaigns setup							</li>
+													</ul>
+											</div>
+
+										<img decoding="async" class="bg-shape" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-mask-img.webp" alt="s2-mask-img">
+					
+										<img decoding="async" class="bg-shape-hover" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-mask-img-hover.webp" alt="s2-mask-img-hover">
+					
+				</div>
+								<div class="nm-steps-2-card wow fadeInRight2 has-steps-3">
+					<div class="steps-x-icon">
+												<h5 class="nm-h-1 steps-number">Step: 03</h5>
+						
+												<div class="card-icon">
+							<i aria-hidden="true" class="flaticon flaticon-increase"></i>						</div>
+											</div>
+					<div class="padding-wrap">
+												<p class="nm-p-1 date">
+							[ 3st ] Week							<i aria-hidden="true" class="flaticon flaticon-calendar"></i>						</p>
+																		<h4 class="nm-h-2 title">Grow Business</h4>
+						<div class="line"></div>
+						
+												<p class="nm-p-1 disc">We learn about your brand, goals, and audience.</p>
+						
+												<ul class="wa-ul steps-list">
+														<li class="nm-h-1">
+								<span class="number">9.</span>Reporting setup							</li>
+														<li class="nm-h-1">
+								<span class="number">10.</span>Actionable insight							</li>
+														<li class="nm-h-1">
+								<span class="number">11.</span>Account access							</li>
+													</ul>
+											</div>
+
+										<img decoding="async" class="bg-shape" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-mask-img.webp" alt="s2-mask-img">
+					
+										<img decoding="async" class="bg-shape-hover" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-mask-img-hover.webp" alt="s2-mask-img-hover">
+					
+				</div>
+							</div>
+		</div>
+	</div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-224ba0e e-con-full e-flex e-con e-parent" data-id="224ba0e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a2a6981 elementor-widget elementor-widget-tx_testimonial elh-el tx_testimonial" data-id="a2a6981" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_2&quot;}" data-widget_type="tx_testimonial.default">
+				<div class="elementor-widget-container">
+					<section class="nm-testimonial-2-area pt-95 pb-50 wa-p-relative home-2-bg-clr tx-section">
+
+    	<div class="home-2-bg-noise"
+	data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+	</div>
+	
+        <div class="nm-testimonial-2-bg-shape-1">
+        <img decoding="async" class="wa_parallax_shape_3" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-3d-shape-1.webp" alt="t2-3d-shape-1">
+    </div>
+    
+    <div class="container nm-container-2">
+        <!-- section-title -->
+        <div class="nm-testimonial-2-sec-title mb-35">
+            <div class="left">
+                                <h6 class="nm-subtitle-2">
+                                        <span class="icon has-h3-gd-text">
+                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </span>
+                                        <span class="text">05. Testimonials</span>
+                    <span class="line"></span>
+                </h6>
+                                <h2 class="tx-title nm-sec-title-2 wa_bg_position">The best reviews from Clients</h2>            </div>
+
+            <div class="right">
+                                <p class="nm-p-1 sec-disc wow fadeInRight2">
+                    Don't just take our word for it-see what our clients think.                </p>
+                
+                                <a href="https://themexriver.com/wp/nimo/testimonial/"
+                target="_self"
+                rel=""
+                aria-label="All Review" class="nm-pr-btn-2 wow fadeInRight2 has-v3">
+                                        <span class="icon">
+                        <i aria-hidden="true" class="fas fa-angle-right"></i>                        <i aria-hidden="true" class="fas fa-angle-right"></i>                    </span>
+                    
+                                        <span class="text"
+                        data-back="All Review"
+                        data-front="All Review">
+                    </span>
+                                    </a>
+                            </div>
+        </div>
+
+        <div class="nm-testimonial-2-wrap">
+            <!-- left-slider -->
+            <div class="nm-testimonial-2-img-slider wa-fix">
+                <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                        <div class="nm-testimonial-2-img-slider-single wa-img-cover wa-fix has-testimonial-3">
+                                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-author-1.webp" alt="t2-author-1">
+                            
+                            <div class="content-wrap">
+                                <div class="content-wrap-inner">
+                                    <div class="left">
+                                                                                <h4 class="nm-h-2 author-name">Jamia R.</h4>
+                                        
+                                                                                <p class="nm-p-1 author-dg">Startup Founder</p>
+                                                                            </div>
+
+                                                                        <h5 class="nm-h-1 author-rating">
+                                        4.9                                        <i aria-hidden="true" class="fas fa-star"></i>                                    </h5>
+                                                                    </div>
+                            </div>
+                                                         <div class="nm-testimonial-3-img-masking">
+                                <div class="nm-testimonial-3-img-clr"></div>
+                            </div>
+                                                    </div>
+                    </div>
+                                        <div class="swiper-slide">
+                        <div class="nm-testimonial-2-img-slider-single wa-img-cover wa-fix has-testimonial-3">
+                                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-author-2.webp" alt="t2-author-2">
+                            
+                            <div class="content-wrap">
+                                <div class="content-wrap-inner">
+                                    <div class="left">
+                                                                                <h4 class="nm-h-2 author-name">Jamia R.</h4>
+                                        
+                                                                                <p class="nm-p-1 author-dg">Startup Founder</p>
+                                                                            </div>
+
+                                                                        <h5 class="nm-h-1 author-rating">
+                                        4.9                                        <i aria-hidden="true" class="fas fa-star"></i>                                    </h5>
+                                                                    </div>
+                            </div>
+                                                         <div class="nm-testimonial-3-img-masking">
+                                <div class="nm-testimonial-3-img-clr"></div>
+                            </div>
+                                                    </div>
+                    </div>
+                                        <div class="swiper-slide">
+                        <div class="nm-testimonial-2-img-slider-single wa-img-cover wa-fix has-testimonial-3">
+                                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-author-3.webp" alt="t2-author-3">
+                            
+                            <div class="content-wrap">
+                                <div class="content-wrap-inner">
+                                    <div class="left">
+                                                                                <h4 class="nm-h-2 author-name">Jamia R.</h4>
+                                        
+                                                                                <p class="nm-p-1 author-dg">Startup Founder</p>
+                                                                            </div>
+
+                                                                        <h5 class="nm-h-1 author-rating">
+                                        4.9                                        <i aria-hidden="true" class="fas fa-star"></i>                                    </h5>
+                                                                    </div>
+                            </div>
+                                                         <div class="nm-testimonial-3-img-masking">
+                                <div class="nm-testimonial-3-img-clr"></div>
+                            </div>
+                                                    </div>
+                    </div>
+                                        <div class="swiper-slide">
+                        <div class="nm-testimonial-2-img-slider-single wa-img-cover wa-fix has-testimonial-3">
+                                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-author-4.webp" alt="t2-author-4">
+                            
+                            <div class="content-wrap">
+                                <div class="content-wrap-inner">
+                                    <div class="left">
+                                                                                <h4 class="nm-h-2 author-name">Jamia R.</h4>
+                                        
+                                                                                <p class="nm-p-1 author-dg">Startup Founder</p>
+                                                                            </div>
+
+                                                                        <h5 class="nm-h-1 author-rating">
+                                        4.9                                        <i aria-hidden="true" class="fas fa-star"></i>                                    </h5>
+                                                                    </div>
+                            </div>
+                                                         <div class="nm-testimonial-3-img-masking">
+                                <div class="nm-testimonial-3-img-clr"></div>
+                            </div>
+                                                    </div>
+                    </div>
+                                        <div class="swiper-slide">
+                        <div class="nm-testimonial-2-img-slider-single wa-img-cover wa-fix has-testimonial-3">
+                                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-author-5.webp" alt="t2-author-5">
+                            
+                            <div class="content-wrap">
+                                <div class="content-wrap-inner">
+                                    <div class="left">
+                                                                                <h4 class="nm-h-2 author-name">Jamia R.</h4>
+                                        
+                                                                                <p class="nm-p-1 author-dg">Startup Founder</p>
+                                                                            </div>
+
+                                                                        <h5 class="nm-h-1 author-rating">
+                                        4.9                                        <i aria-hidden="true" class="fas fa-star"></i>                                    </h5>
+                                                                    </div>
+                            </div>
+                                                         <div class="nm-testimonial-3-img-masking">
+                                <div class="nm-testimonial-3-img-clr"></div>
+                            </div>
+                                                    </div>
+                    </div>
+                                        <div class="swiper-slide">
+                        <div class="nm-testimonial-2-img-slider-single wa-img-cover wa-fix has-testimonial-3">
+                                                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-author-6.webp" alt="t2-author-6">
+                            
+                            <div class="content-wrap">
+                                <div class="content-wrap-inner">
+                                    <div class="left">
+                                                                                <h4 class="nm-h-2 author-name">Jamia R.</h4>
+                                        
+                                                                                <p class="nm-p-1 author-dg">Startup Founder</p>
+                                                                            </div>
+
+                                                                        <h5 class="nm-h-1 author-rating">
+                                        4.9                                        <i aria-hidden="true" class="fas fa-star"></i>                                    </h5>
+                                                                    </div>
+                            </div>
+                                                         <div class="nm-testimonial-3-img-masking">
+                                <div class="nm-testimonial-3-img-clr"></div>
+                            </div>
+                                                    </div>
+                    </div>
+                                    </div>
+            </div>
+
+            <!-- right -->
+            <div class="nm-testimonial-2-right wa-fix">
+                <!-- rating -->
+                                <div class="nm-testimonial-2-rating">
+                                        <div class="rating-icon">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>                    </div>
+                    
+                                        <p class="nm-p-1 rating-text">Most of our clients are satisfied: Share your review</p>
+                    
+                    <div class="line"></div>
+                </div>
+                
+                <div class="nm-testimonial-2-right-inner wa-fix">
+
+                                        <div class="nm-slider-btn-1 has-left t2_slider_prev ">
+                        <div class="icon wa_magnetic_btn t2_slider_prev">
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- preview-slider -->
+                    <div class="nm-testimonial-2-preview-slider nm_t2_preview_slider_active wa-fix">
+                        <div class="swiper-wrapper">
+                                                        <div class="swiper-slide">
+                                                                <div class="nm-testimonial-2-preview-slider-single wa-fix wa-img-cover">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-1.webp" alt="t1-author-1">
+                                </div>
+                                                            </div>
+                                                        <div class="swiper-slide">
+                                                                <div class="nm-testimonial-2-preview-slider-single wa-fix wa-img-cover">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-2.webp" alt="t1-author-2">
+                                </div>
+                                                            </div>
+                                                        <div class="swiper-slide">
+                                                                <div class="nm-testimonial-2-preview-slider-single wa-fix wa-img-cover">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-3.webp" alt="t1-author-3">
+                                </div>
+                                                            </div>
+                                                        <div class="swiper-slide">
+                                                                <div class="nm-testimonial-2-preview-slider-single wa-fix wa-img-cover">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-4.webp" alt="t1-author-4">
+                                </div>
+                                                            </div>
+                                                        <div class="swiper-slide">
+                                                                <div class="nm-testimonial-2-preview-slider-single wa-fix wa-img-cover">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-5.webp" alt="t1-author-5">
+                                </div>
+                                                            </div>
+                                                        <div class="swiper-slide">
+                                                                <div class="nm-testimonial-2-preview-slider-single wa-fix wa-img-cover">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t1-author-6.webp" alt="t1-author-6">
+                                </div>
+                                                            </div>
+                                                    </div>
+                    </div>
+
+                    <!-- slider-btn -->
+                                        <div class="nm-slider-btn-1 t2_slider_next ">
+                        <div class="icon wa_magnetic_btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="nm-testimonial-2-content-slider wa-fix">
+                    <div class="swiper-wrapper">
+                                                <div class="swiper-slide">
+                                                        <p class="nm-p-1 nm-testimonial-2-content-slider-single">
+                                "1From start to finish, the communication was seamless and the design blew us away. They really know how to bring a brand to life!"                            </p>
+                                                    </div>
+                                                <div class="swiper-slide">
+                                                        <p class="nm-p-1 nm-testimonial-2-content-slider-single">
+                                "2From start to finish, the communication was seamless and the design blew us away. They really know how to bring a brand to life!"                            </p>
+                                                    </div>
+                                                <div class="swiper-slide">
+                                                        <p class="nm-p-1 nm-testimonial-2-content-slider-single">
+                                "2From start to finish, the communication was seamless and the design blew us away. They really know how to bring a brand to life!"                            </p>
+                                                    </div>
+                                                <div class="swiper-slide">
+                                                        <p class="nm-p-1 nm-testimonial-2-content-slider-single">
+                                "2From start to finish, the communication was seamless and the design blew us away. They really know how to bring a brand to life!"                            </p>
+                                                    </div>
+                                                <div class="swiper-slide">
+                                                        <p class="nm-p-1 nm-testimonial-2-content-slider-single">
+                                "2From start to finish, the communication was seamless and the design blew us away. They really know how to bring a brand to life!"                            </p>
+                                                    </div>
+                                                <div class="swiper-slide">
+                                                        <p class="nm-p-1 nm-testimonial-2-content-slider-single">
+                                "2From start to finish, the communication was seamless and the design blew us away. They really know how to bring a brand to life!"                            </p>
+                                                    </div>
+                                            </div>
+                </div>
+
+                <div class="nm-testimonial-2-right-inner-line"></div>
+
+                <div class="nm-testimonial-2-partner">
+                                        <p class="nm-p-1 partner-title">
+                        Trusted brand:                    </p>
+                                                            <div class="nm-partner-1-logo-mask wa-fix">
+                        <div class="nm-partner-1-logo-marquee wa_marquee_left">
+                            <div class="nm-partner-1-logo-wrap">
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-3.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-4.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-1.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-2.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-2.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-2.webp" alt="">
+                                </div>
+                                                                <div class="nm-partner-1-logo">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-5.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-5.webp" alt="">
+                                    <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/p1-logo-5.webp" alt="">
+                                </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-373457f e-con-full e-flex e-con e-parent" data-id="373457f" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-4ff1689 elementor-widget elementor-widget-tx_pricing_section elh-el tx_pricing_section" data-id="4ff1689" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_1&quot;}" data-widget_type="tx_pricing_section.default">
+				<div class="elementor-widget-container">
+					<section class="nm-price-2-area pt-70 pb-130 wa-p-relative home-2-bg-clr tx-section">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+        <div class="nm-price-2-bg-shape-1">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-2.webp"
+        alt="s2-3d-shape-2">
+    </div>
+    
+        <div class="nm-price-2-bg-shape-2">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-3.png"
+        alt="s2-3d-shape-3">
+    </div>
+    
+
+    <div class="container nm-container-2">
+
+        <!-- section-title -->
+        <div class="nm-price-2-sec-title mb-45 fix">
+
+            <!-- left -->
+            <div class="left ">
+                                <h6 class="nm-subtitle-2">
+                                        <span class="icon has-h3-gd-text">
+                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </span>
+                                        <span class="text">06. Pricing</span>
+                    <span class="line"></span>
+                </h6>
+                
+                <h2 class="tx-title nm-sec-title-2 wa_bg_position">Nimo Digital marketing agency pricing</h2>            </div>
+
+            <div class="right">
+                                <p class="nm-p-1 sec-disc wow fadeInRight2">At <b>Nimo Digital Agency.</b> we don't just build website - we create digital experiences that inspire, engage, and covert</p>
+                
+                                <div class="nm-price-2-btn-wrap wow fadeInRight2" data-wow-delay=".2s">
+                    <div class="nm-price-2-toggle-btn has-price-3">
+                                                <button class="nm-h-2 btn-elm">Monthly</button>
+                        
+                                                <button class="nm-h-2 btn-elm">Yearly</button>
+                                            </div>
+                                        <h6 class="nm-price-2-btn-offer nm-h-1">Save 25%</h6>
+                                    </div>
+                            </div>
+        </div>
+
+                <div class="nm-price-2-wrap">
+                        <div class="nm-price-2-card wow fadeInUp2 has-price-3" data-wow-delay=&quot;.1s&quot;>
+                <div class="card-top">
+                    <div class="package-x-icon">
+                                                <h5 class="nm-h-1 package-name">Basic</h5>
+                        
+                                            </div>
+
+                    <div class="price-wrap">
+                        <h5 class="nm-h-2 price monthly">&#036;10 <span>/month</span></h5>
+                        <h5 class="nm-h-2 price monthly">&#036;99 <span>/year</span></h5>
+                    </div>
+
+                                        <p class="nm-p-1 package-disc">
+                        Perfect for startup and small business online presence.                    </p>
+                                    </div>
+
+                                <a href="https://themexriver.com/wp/nimo/contact/"
+                target="_self"
+                rel=""
+                aria-label="Get started" class="nm-h-2 card-btn">
+                    Get started                    <i aria-hidden="true" class="flaticon-right-arrow"></i>                </a>
+                
+                <div class="card-bottom">
+                                        <p class="nm-p-1 card-body-title">
+                        What you Get                        <span></span>
+                    </p>
+                    
+                                        <ul class="wa-ul package-features">
+                                                <li class="nm-p-1">8–10 posts per month (static + reels/stories)</li>
+                                                <li class="nm-p-1">Caption writing &amp; hashtag strategy</li>
+                                                <li class="nm-p-1">1 Facebook or Instagram ad campaign</li>
+                                                <li class="nm-p-1">Ad copy, creative, and audience targeting</li>
+                                                <li class="nm-p-1">Email support &amp; one strategy call per month</li>
+                                                <li class="nm-p-1">8–10 posts per month (static + reels/stories)</li>
+                                                <li class="nm-p-1">Option to pause or upgrade anytime</li>
+                                            </ul>
+                                    </div>
+            </div>
+                        <div class="nm-price-2-card wow fadeInUp2 has-price-3" data-wow-delay=&quot;.2s&quot;>
+                <div class="card-top">
+                    <div class="package-x-icon">
+                                                <h5 class="nm-h-1 package-name">Premium</h5>
+                        
+                                            </div>
+
+                    <div class="price-wrap">
+                        <h5 class="nm-h-2 price monthly">&#036;100 <span>/month</span></h5>
+                        <h5 class="nm-h-2 price monthly">&#036;299 <span>/year</span></h5>
+                    </div>
+
+                                        <p class="nm-p-1 package-disc">
+                        Ideal for growing brands that need full-scale digital support.                    </p>
+                                    </div>
+
+                                <a href="https://themexriver.com/wp/nimo/contact/"
+                target="_self"
+                rel=""
+                aria-label="Get started" class="nm-h-2 card-btn">
+                    Get started                    <i aria-hidden="true" class="flaticon-right-arrow"></i>                </a>
+                
+                <div class="card-bottom">
+                                        <p class="nm-p-1 card-body-title">
+                        What you Get                        <span></span>
+                    </p>
+                    
+                                        <ul class="wa-ul package-features">
+                                                <li class="nm-p-1">8–10 posts per month (static + reels/stories)</li>
+                                                <li class="nm-p-1">Caption writing &amp; hashtag strategy</li>
+                                                <li class="nm-p-1">1 Facebook or Instagram ad campaign</li>
+                                                <li class="nm-p-1">Ad copy, creative, and audience targeting</li>
+                                                <li class="nm-p-1">Email support &amp; one strategy call per month</li>
+                                                <li class="nm-p-1">8–10 posts per month (static + reels/stories)</li>
+                                                <li class="nm-p-1">Option to pause or upgrade anytime</li>
+                                            </ul>
+                                    </div>
+            </div>
+                        <div class="nm-price-2-card wow fadeInUp2 has-price-3" >
+                <div class="card-top">
+                    <div class="package-x-icon">
+                                                <h5 class="nm-h-1 package-name">Advance</h5>
+                        
+                                            </div>
+
+                    <div class="price-wrap">
+                        <h5 class="nm-h-2 price monthly">&#036;550 <span>/month</span></h5>
+                        <h5 class="nm-h-2 price monthly">&#036;999 <span>/year</span></h5>
+                    </div>
+
+                                        <p class="nm-p-1 package-disc">
+                        For businesses seeking advanced strategy, full creative support.                    </p>
+                                    </div>
+
+                                <a href="https://themexriver.com/wp/nimo/contact/"
+                target="_self"
+                rel=""
+                aria-label="Get started" class="nm-h-2 card-btn">
+                    Get started                    <i aria-hidden="true" class="flaticon-right-arrow"></i>                </a>
+                
+                <div class="card-bottom">
+                                        <p class="nm-p-1 card-body-title">
+                        What you Get                        <span></span>
+                    </p>
+                    
+                                        <ul class="wa-ul package-features">
+                                                <li class="nm-p-1">8–10 posts per month (static + reels/stories)</li>
+                                                <li class="nm-p-1">Caption writing &amp; hashtag strategy</li>
+                                                <li class="nm-p-1">1 Facebook or Instagram ad campaign</li>
+                                                <li class="nm-p-1">Ad copy, creative, and audience targeting</li>
+                                                <li class="nm-p-1">Email support &amp; one strategy call per month</li>
+                                                <li class="nm-p-1">8–10 posts per month (static + reels/stories)</li>
+                                                <li class="nm-p-1">Option to pause or upgrade anytime</li>
+                                            </ul>
+                                    </div>
+            </div>
+                    </div>
+        
+                        <div class="nm-price-2-all-plans mt-55 fadeInUp2 wow">
+            <div class="ani-line"></div>
+            <h4 class="nm-h-2 title">All Plans Include</h4>
+            <div class="ani-line has-right"></div>
+        </div>
+        
+        <div class="nm-price-2-marquee-wrap wa-fix mt-50 wow fadeInUp2">
+            <div class="nm-price-2-marquee wa_marquee_left_not_pause d-inline-block">
+                <div class="nm-price-2-marquee-elm has-price-3">
+                                        <h4 class="nm-h-2 single-elm">
+                        Custom Reports                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </h4>
+                                        <h4 class="nm-h-2 single-elm">
+                        Collaboration Tools                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </h4>
+                                        <h4 class="nm-h-2 single-elm">
+                        Mobile Access                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </h4>
+                                        <h4 class="nm-h-2 single-elm">
+                        Data Security                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </h4>
+                                        <h4 class="nm-h-2 single-elm">
+                        It Solutions                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </h4>
+                                        <h4 class="nm-h-2 single-elm">
+                        Technology                        <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                    </h4>
+                                    </div>
+            </div>
+        </div>
+            </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-685384e e-con-full e-flex e-con e-parent" data-id="685384e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a7c46ac elementor-widget elementor-widget-tx_newsletter elh-el tx_newsletter" data-id="a7c46ac" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_1&quot;}" data-widget_type="tx_newsletter.default">
+				<div class="elementor-widget-container">
+					<section class="nm-trial-2-area wa-p-relative wa-fix pt-90 tx-section">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+    <div class="container nm-container-2">
+        <div class="nm-trial-2-wrap wa-p-relative">
+                        <div class="bg-shape">
+                <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/t2-bg-shape.webp" alt="t2-bg-shape">
+            </div>
+            
+            <div class="nm-trial-2-sec-title mb-65">
+                                <h5 class="subtitle nm-p-1">
+                                        <i aria-hidden="true" class="flaticon flaticon-electricity"></i>                                        Free Trial                </h5>
+                                <h2 class="tx-title nm-sec-title-2 wa_bg_position">Start your 7-day free trial</h2>                                <p class="nm-p-1 sec-disc wow fadeInUp2 tx-description">
+                    Experience hassle-free project management with a free trial—no commitment required.                </p>
+                            </div>
+
+            <!-- cta -->
+                        <div class="nm-trial-2-form wa-p-relative mb-45 wow fadeInUp2 ">
+                
+<div class="wpcf7 no-js" id="wpcf7-f1356-p1416-o1" lang="en-US" dir="ltr" data-wpcf7-id="1356">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/wp/nimo/home-03/#wpcf7-f1356-p1416-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="1356" /><input type="hidden" name="_wpcf7_version" value="6.1.5" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f1356-p1416-o1" /><input type="hidden" name="_wpcf7_container_post" value="1416" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</fieldset>
+<span class="wpcf7-form-control-wrap" data-name="email-412"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email nm-trial-2-form-input wa_placeholder nm-p-1" autocomplete="email" aria-required="true" aria-invalid="false" placeholder="Enter your mail" value="" type="email" name="email-412" /></span><button type="submit" class="nm-trial-2-form-btn nm-h-1">
+                                Get Started
+                            </button><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+            </div>
+            
+                        <ul class="wa-ul nm-trial-2-list">
+                                <li class="nm-h-1 wow fadeInRight2">
+                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                    Free 7-day trial                </li>
+                                <li class="nm-h-1 wow fadeInRight2">
+                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                    No credit card required                </li>
+                                <li class="nm-h-1 wow fadeInRight2">
+                    <i aria-hidden="true" class="flaticon flaticon-check"></i>                    Cancel anytime                </li>
+                            </ul>
+            
+            <!-- counter -->
+                        <div class="nm-trial-2-counter mt-40">
+
+                                <div class="nm-trial-2-counter-single wow fadeInRight2 has-trial-3" data-wow-delay=&quot;.2s&quot;>
+                    <h4 class="nm-h-2 number">
+                        <span class="counter">390</span>+                    </h4>
+                                        <p class="nm-p-1 disc">Delivered projects</p>
+                                    </div>
+                                <div class="nm-trial-2-counter-single wow fadeInRight2 has-trial-3" >
+                    <h4 class="nm-h-2 number">
+                        <span class="counter">90</span>%                    </h4>
+                                        <p class="nm-p-1 disc">Success Rate</p>
+                                    </div>
+                                <div class="nm-trial-2-counter-single wow fadeInRight2 has-trial-3" >
+                    <h4 class="nm-h-2 number">
+                        <span class="counter">15</span>+                    </h4>
+                                        <p class="nm-p-1 disc">Years of experience</p>
+                                    </div>
+                
+            </div>
+                    </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-c9825e6 e-con-full e-flex e-con e-parent" data-id="c9825e6" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d2cd080 elementor-widget elementor-widget-tx_contact_info elh-el tx_contact_info" data-id="d2cd080" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_2&quot;}" data-widget_type="tx_contact_info.default">
+				<div class="elementor-widget-container">
+					<section class="nm-contact-2-area  pt-100 wa-p-relative tx-section">
+        <div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+    </div>
+    
+        <div class="nm-contact-2-bg-3d-shape ">
+        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-bg-3D-shape.webp" alt="s2-bg-3D-shape">
+    </div>
+    
+        <div class="nm-contact-2-bg-shape-2">
+        <img decoding="async" class="wa_parallax_shape_2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-3d-shape-2.png" alt="c2-3d-shape-2">
+    </div>
+    
+    <div class="container nm-container-1">
+
+        <!-- section-title -->
+        <div class="nm-contact-2-sec-title mb-55">
+                        <h6 class="nm-subtitle-2">
+                                <span class="icon has-h3-gd-text">
+                    <i aria-hidden="true" class="flaticon flaticon-asterisk-1"></i>                </span>
+                                <span class="text">07. Contact us</span>
+                <span class="line"></span>
+            </h6>
+                        <h2 class="tx-title nm-sec-title-2 wa_bg_position">Want to work with us? Let's connect</h2>        </div>
+
+
+        <div class="nm-contact-1-wrap wa-p-relative">
+
+            <div class="nm-contact-1-img wa-p-relative wow slideInUp2">
+                                <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c1-img-1-1.webp" alt="c1-img-1">
+                
+                <div class="nm-contact-1-img-location">
+                    <div class="dot-icon"></div>
+
+                                        <div class="arrow-icon">
+                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/left-arrow.webp" alt="left-arrow">
+                    </div>
+                    
+                                        <div class="icon">
+                        <img decoding="async" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/a2-logo-favicon.webp" alt="a2-logo-favicon">
+                    </div>
+                                    </div>
+            </div>
+
+
+            <!-- right -->
+            <div class="nm-contact-1-right">
+
+                <!-- social-link -->
+                <div class="nm-contact-1-social has-contact-3">
+                                                            <a href="#"
+                    target="_self"
+                    rel="" aria-label="name" class="link-elm nm-h-1 wow fadeInRight2" data-wow-delay=".1s">
+                        Twitter                        <span class="icon">
+                            <i aria-hidden="true" class="fab fa-x-twitter"></i>                        </span>
+                    </a>
+                                        <a href="#"
+                    target="_self"
+                    rel="" aria-label="name" class="link-elm nm-h-1 wow fadeInRight2" data-wow-delay=".1s">
+                        Behance                        <span class="icon">
+                            <i aria-hidden="true" class="fab fa-behance"></i>                        </span>
+                    </a>
+                                        <a href="#"
+                    target="_self"
+                    rel="" aria-label="name" class="link-elm nm-h-1 wow fadeInRight2" data-wow-delay=".1s">
+                        Dribble                        <span class="icon">
+                            <i aria-hidden="true" class="fab fa-dribbble"></i>                        </span>
+                    </a>
+                                        <a href="#"
+                    target="_self"
+                    rel="" aria-label="name" class="link-elm nm-h-1 wow fadeInRight2" data-wow-delay=".1s">
+                        Instagram                        <span class="icon">
+                            <i aria-hidden="true" class="fab fa-instagram"></i>                        </span>
+                    </a>
+                                        
+                                        <a href="https://themexriver.com/wp/nimo/contact/"
+                    target="_self"
+                    rel=""
+                    aria-label="Get In touch"
+                    class="link-elm nm-h-1 wow fadeInRight2" data-wow-delay=".5s">
+                        Get In touch
+                                                <span class="icon">
+                            <i aria-hidden="true" class="flaticon flaticon-return"></i>                        </span>
+                                            </a>
+                                    </div>
+
+                <!-- contact-info -->
+                                <div class="nm-contact-1-info mt-85">
+                                        <div class="nm-contact-1-info-single wow fadeInRight2" data-wow-delay=".1s">
+                                                <div class="icon">
+                            <i aria-hidden="true" class="flaticon flaticon-maps-and-flags"></i>                        </div>
+                        
+                                                <h4 class="nm-h-1 title">Office Address</h4>
+                        
+                        <p class="nm-p-1 disc">12/A, New Booston Tower, New York, US</p>                    </div>
+                                        <div class="nm-contact-1-info-single wow fadeInRight2" data-wow-delay=".2s">
+                                                <div class="icon">
+                            <i aria-hidden="true" class="flaticon flaticon-costumer-service"></i>                        </div>
+                        
+                                                <h4 class="nm-h-1 title">24/7 Support</h4>
+                        
+                        <p class="nm-p-1 disc"><b>Call</b><a href="#" aria-label="name">+324 5678 4321</a></p><p class="nm-p-1 disc"><b>Mail</b><a href="#" aria-label="name">info@gmail.com</a></p>                    </div>
+                                        <div class="nm-contact-1-info-single wow fadeInRight2" data-wow-delay=".3s">
+                                                <div class="icon">
+                            <i aria-hidden="true" class="flaticon flaticon-maps-and-flags"></i>                        </div>
+                        
+                                                <h4 class="nm-h-1 title">Business Hours</h4>
+                        
+                        <p class="nm-p-1 disc">Mon - Sat 8 AM - 10 PM</p><p class="nm-p-1 disc">Sun 11 AM - 5 PM</p>                    </div>
+                                    </div>
+                            </div>
+        </div>
+    </div>
+</section>				</div>
+				</div>
+				</div>
+				</div>
+													<div data-elementor-type="wp-post" data-elementor-id="1588" class="elementor elementor-1588">
+				<div class="elementor-element elementor-element-385ad33 e-con-full e-flex e-con e-parent" data-id="385ad33" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-dd65bb8 elementor-widget elementor-widget-tx_footers elh-el tx_footers" data-id="dd65bb8" data-element_type="widget" data-e-type="widget" data-settings="{&quot;design_style&quot;:&quot;style_3&quot;}" data-widget_type="tx_footers.default">
+				<div class="elementor-widget-container">
+					<footer class="nm-footer-2-area has-footer-3 wa-p-relative wa-fix pt-65 home-2-bg-clr tx-section">
+		<div class="home-2-bg-noise" data-background="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/h2-bg-noise-1.gif">
+	</div>
+	
+		<div class="nm-footer-2-bg-shape-1">
+		<img class="wow fadeInUp2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/c2-3d-shape-2.png" alt="c2-3d-shape-2">
+	</div>
+	
+		<div class="nm-footer-2-bg-shape-2">
+		<img class="wow fadeInUp2" src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/s2-3d-shape-3.png" alt="s2-3d-shape-3">
+	</div>
+	
+	<div class="nm-footer-1-container">
+		<div class="nm-footer-1-main mb-80">
+			<div class="nm-footer-1-widget">
+								<a href="https://themexriver.com/wp/nimo" aria-label="logo-4" class="nm-footer-1-logo">
+					<img src="https://themexriver.com/wp/nimo/wp-content/uploads/2025/08/logo-4.webp" alt="logo-4">
+				</a>
+												<p class="nm-p-1 nm-footer-1-disc">
+					Creative minds building impactful digital experience.				</p>
+				
+				<div class="nm-footer-1-hire">
+										<a href="mailto:info@nimo.com"
+					target="_self"
+					rel=""
+					aria-label="info@nimo.com" class="hire-mail nm-p-1">
+						<i aria-hidden="true" class="fas fa-envelope"></i>						info@nimo.com					</a>
+					
+										<h4 class="nm-h-1 hire-title btn-split-right">
+						<span></span>
+						<a href="https://themexriver.com/wp/nimo/contact/"
+						target="_self"
+						rel="">
+							Available for hire!						</a>
+					</h4>
+									</div>
+			</div>
+
+			<!-- single-widget -->
+						<div class="nm-footer-1-widget">
+								<h4 class="widget-title">Quick Navigation</h4>
+								<ul class="wa-ul nm-footer-1-menu btn-split-right">
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/about-us/"
+						target="_self"
+						rel=""
+						aria-label="About us">
+							About us						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/about-us/"
+						target="_self"
+						rel=""
+						aria-label="Features">
+							Features						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/price-page/"
+						target="_self"
+						rel=""
+						aria-label="Pricing">
+							Pricing						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/testimonial/"
+						target="_self"
+						rel=""
+						aria-label="Testimonials">
+							Testimonials						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/faqs-page/"
+						target="_self"
+						rel=""
+						aria-label="FAQ&#039;s">
+							FAQ&#039;s						</a>
+					</li>
+									</ul>
+			</div>
+			
+						<div class="nm-footer-1-widget">
+								<h4 class="widget-title">All Pages</h4>
+				
+				<ul class="wa-ul nm-footer-1-menu btn-split-right">
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/"
+						target="_self"
+						rel=""
+						aria-label="Home">
+							Home						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/contact/"
+						target="_self"
+						rel=""
+						aria-label="Contact">
+							Contact						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/blog/"
+						target="_self"
+						rel=""
+						aria-label="Blogs">
+							Blogs						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/our-team/"
+						target="_self"
+						rel=""
+						aria-label="Team">
+							Team						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/our-team/"
+						target="_self"
+						rel=""
+						aria-label="Privacy Policy">
+							Privacy Policy						</a>
+					</li>
+										<li class="nm-p-1">
+						<a href="https://themexriver.com/wp/nimo/404"
+						target="_self"
+						rel=""
+						aria-label="404">
+							404						</a>
+					</li>
+									</ul>
+			</div>
+			
+			<!-- single-widget -->
+						<div class="nm-footer-1-widget">
+								<h4 class="widget-title">
+					Social Media				</h4>
+				
+				<div class="nm-footer-1-social">
+										<a class="link-elm" href="#"
+					target="_self"
+					rel=""
+					aria-label="name">
+						<i aria-hidden="true" class="fab fa-linkedin-in"></i>					</a>
+										<a class="link-elm" href="#"
+					target="_self"
+					rel=""
+					aria-label="name">
+						<i aria-hidden="true" class="fab fa-instagram"></i>					</a>
+										<a class="link-elm" href="#"
+					target="_self"
+					rel=""
+					aria-label="name">
+						<i aria-hidden="true" class="fab fa-x-twitter"></i>					</a>
+									</div>
+			</div>
+					</div>
+
+		<!-- footer-bottom -->
+		<div class="nm-footer-1-bottom wa-p-relative">
+
+						<div class="nm-about-1-line">
+				<div class="nm-about-1-line-border wa-no-ani-tf"></div>
+				<div class="nm-about-1-line-plus">
+					<span class="plus">+</span>
+				</div>
+			</div>
+			
+						<p class="nm-p-1 nm-footer-1-bottom-copyright">
+				© All rights reserved <span class="copyright-year"></span>			</p>
+			
+						<p class="nm-p-1 nm-footer-1-bottom-make">
+				Make with
+                            <i class="fa-solid fa-heart"></i>
+                            by
+                            <a href="https://themexriver.com" aria-label="themexriver">Themexriver</a>			</p>
+			
+						<ul class="wa-ul nm-footer-1-bottom-link">
+								<li class="nm-p-1">
+					<a href="#"
+					target="_self"
+					rel=""
+					aria-label="Sitemap">
+						Sitemap					</a>
+				</li>
+							</ul>
+					</div>
+	</div>
+</footer>				</div>
+				</div>
+				</div>
+				</div>
+						
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/wp/nimo/*"},{"not":{"href_matches":["/wp/nimo/wp-*.php","/wp/nimo/wp-admin/*","/wp/nimo/wp-content/uploads/*","/wp/nimo/wp-content/*","/wp/nimo/wp-content/plugins/*","/wp/nimo/wp-content/themes/nimo/*","/wp/nimo/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+				<script>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<link rel='stylesheet' id='wc-blocks-style-css' href='https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.6.2' media='all' />
+<link rel='stylesheet' id='elementor-post-1509-css' href='https://themexriver.com/wp/nimo/wp-content/uploads/elementor/css/post-1509.css?ver=1779355309' media='all' />
+<link rel='stylesheet' id='elementor-post-1588-css' href='https://themexriver.com/wp/nimo/wp-content/uploads/elementor/css/post-1588.css?ver=1779355309' media='all' />
+<script id="wp-hooks-js" src="https://themexriver.com/wp/nimo/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="https://themexriver.com/wp/nimo/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/themexriver.com\/wp\/nimo\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5"></script>
+<script id="bootstrap-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/bootstrap-min.js?ver=7.0"></script>
+<script id="swiper-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/swiper.min.js?ver=7.0"></script>
+<script id="lenis-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/lenis.min.js?ver=7.0"></script>
+<script id="wow-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/wow-min.js?ver=7.0"></script>
+<script id="canvas-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/canvas.js?ver=7.0"></script>
+<script id="mCustomScrollbar-concat-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/mCustomScrollbar.concat.min.js?ver=7.0"></script>
+<script id="nice-select-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/nice-select.min.js?ver=7.0"></script>
+<script id="jquery-marquee-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/jquery.marquee.min.js?ver=7.0"></script>
+<script id="magnific-popup-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/magnific-popup.min.js?ver=7.0"></script>
+<script id="SplitText-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/SplitText.min.js?ver=7.0"></script>
+<script id="gsap-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/gsap.min.js?ver=7.0"></script>
+<script id="customEase-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/customEase.min.js?ver=7.0"></script>
+<script id="counterup-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/counterup.min.js?ver=7.0"></script>
+<script id="appear-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/appear.js?ver=7.0"></script>
+<script id="waypoints-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/waypoints.min.js?ver=7.0"></script>
+<script id="scrollTrigger-min-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/scrollTrigger.min.js?ver=7.0"></script>
+<script id="text-type-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/text-type.js?ver=7.0"></script>
+<script id="touchspin-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/touchspin.js?ver=7.0"></script>
+<script id="nimo-custom-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/nimo-custom.js?ver=7.0"></script>
+<script id="nimo-core-js" src="https://themexriver.com/wp/nimo/wp-content/themes/nimo/assets/js/nimo-core.js?ver=1781694545"></script>
+<script id="sourcebuster-js-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=10.6.2"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://themexriver.com/wp/nimo/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script id="wc-order-attribution-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=10.6.2"></script>
+<script id="elementor-webpack-runtime-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.0.2"></script>
+<script id="elementor-frontend-modules-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.0.2"></script>
+<script id="jquery-ui-core-js" src="https://themexriver.com/wp/nimo/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.0.2","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"nested-elements":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true},"urls":{"assets":"https:\/\/themexriver.com\/wp\/nimo\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/themexriver.com\/wp\/nimo\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/themexriver.com\/wp\/nimo\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"84037b0c08","atomicFormsSendForm":"37472ddb37"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":1416,"title":"Home%2003%20%E2%80%93%20Nimo","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.0.2"></script>
+<script id="elh-element-helper-js" src="https://themexriver.com/wp/nimo/wp-content/plugins/nimo-core/assets/js/elh-element.js?ver=1781694545"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://themexriver.com/wp/nimo/wp-includes/js/wp-emoji-release.min.js?ver=7.0"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://themexriver.com/wp/nimo/wp-includes/js/wp-emoji-loader.min.js
+</script>
+        </div>
+    </body>
+</html>

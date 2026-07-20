@@ -1,0 +1,437 @@
+/* ─── Hero Section ──────────────────────────────────────────────── */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #0e0e0e;
+}
+
+/* ── Background ── */
+.heroBg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.heroBgImg {
+  object-fit: cover;
+  object-position: center top;
+  filter: grayscale(100%) brightness(0.55);
+}
+
+.heroFgImg {
+  object-fit: cover;
+  object-position: center top;
+  filter: drop-shadow(-15px 15px 40px rgba(0, 0, 0, 0.5));
+}
+
+.heroBgOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(to right,
+      rgba(10, 10, 10, 0.92) 0%,
+      rgba(10, 10, 10, 0.75) 45%,
+      rgba(10, 10, 10, 0.4) 70%,
+      rgba(10, 10, 10, 0.2) 100%);
+}
+
+.heroBgLeft {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(to bottom,
+      rgba(10, 10, 10, 0.6) 0%,
+      transparent 30%,
+      transparent 70%,
+      rgba(10, 10, 10, 0.7) 100%);
+}
+
+/* ── Inner layout ── */
+.heroInner {
+  position: relative;
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 9rem 2.5rem 5rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+
+/* ── Left content ── */
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 680px;
+  padding-bottom: 2rem;
+}
+
+/* Agency name */
+.heroAgencyName {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 10vw, 8.5rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  margin-bottom: 0.2rem;
+}
+
+/* Award badge */
+.heroBadge {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #d6f345;
+  font-family: var(--font-sans);
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.01em;
+  padding-left: 25%;
+}
+
+/* Headline */
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 10vw, 8.5rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  margin-bottom: 3rem;
+}
+
+/* ── Bottom row ── */
+.heroBottom {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Video button */
+.heroVideoBtn {
+  flex-shrink: 0;
+}
+
+.heroVideoRing {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  /* button reset */
+  padding: 0;
+  background: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.heroVideoRing:hover {
+  border-color: #d6f345;
+}
+
+.heroVideoThumb {
+  object-fit: cover;
+}
+
+.heroVideoOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.heroPlayIcon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* Description */
+.heroDesc {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.65;
+  max-width: 360px;
+  font-family: var(--font-sans);
+}
+
+/* CTA button */
+.heroCtaBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1.8rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.heroCtaBtn:hover {
+  background: rgba(214, 243, 69, 0.1);
+  border-color: #d6f345;
+  color: #d6f345;
+}
+
+.heroCtaBtnIcon {
+  width: 32px;
+  height: 32px;
+  background: #d6f345;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.heroCtaBtn:hover .heroCtaBtnIcon {
+  transform: rotate(45deg);
+}
+
+/* ── Social arc (right side) ── */
+.heroFgLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.heroSocialArc {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 340px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 3;
+}
+
+/* Big lime green thick semi-circle track */
+.heroSocialLimeTrack {
+  position: absolute;
+  right: -260px;
+  top: 50%;
+  margin-top: -260px;
+  width: 520px;
+  height: 520px;
+  background: transparent;
+  border-radius: 50%;
+  border: 70px solid #d6f345;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Thin gray circular line with glowing dot */
+.heroSocialThinTrack {
+  position: absolute;
+  right: -340px;
+  top: 50%;
+  margin-top: -340px;
+  width: 680px;
+  height: 680px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  z-index: -1;
+  pointer-events: none;
+  animation: spinTrack 25s linear infinite;
+}
+
+@keyframes spinTrack {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.heroSocialDot {
+  position: absolute;
+  top: 50%;
+  left: -7px;
+  margin-top: -7px;
+  width: 14px;
+  height: 14px;
+  background-color: #d6f345;
+  border-radius: 50%;
+  box-shadow: 0 0 15px 5px rgba(214, 243, 69, 0.4);
+}
+
+/* Asterisk decoration */
+.heroSocialAsterisk {
+  position: absolute;
+  top: calc(50% - 96px);
+  right: 246px;
+  z-index: 2;
+  animation: spinSlow 12s linear infinite;
+  transform-origin: center;
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Social items */
+.heroSocialItem {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111;
+  z-index: 3;
+  text-decoration: none;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s;
+  pointer-events: auto;
+}
+
+.heroSocialItem:hover {
+  transform: scale(1.2) !important;
+  color: #000;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Positions along the lime track calculated via trigonometry for 225px radius */
+.heroSocialWa {
+  top: calc(50% - 218px);
+  right: 90px;
+  transform: rotate(-60deg);
+}
+
+.heroSocialPt {
+  top: calc(50% - 136px);
+  right: 172px;
+  transform: rotate(-30deg);
+}
+
+.heroSocialLi {
+  top: calc(50% - 23px);
+  right: 202px;
+  transform: rotate(0deg);
+}
+
+.heroSocialIg {
+  top: calc(50% + 90px);
+  right: 172px;
+  transform: rotate(30deg);
+}
+
+.heroSocialFb {
+  top: calc(50% + 172px);
+  right: 90px;
+  transform: rotate(60deg);
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .heroSocialArc {
+    display: none;
+  }
+
+  .heroInner {
+    padding: 9rem 2rem 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroAgencyName {
+    font-size: clamp(3rem, 14vw, 5rem);
+  }
+
+  .heroTitle {
+    font-size: clamp(3rem, 14vw, 5rem);
+    margin-bottom: 2rem;
+  }
+
+  .heroBottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .heroDesc {
+    max-width: 100%;
+  }
+}
+
+/* ── Reel Video Modal ── */
+.reelModalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.reelModalContent {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #111;
+  box-shadow: 0 0 0 1px rgba(214, 243, 69, 0.15),
+              0 40px 80px rgba(0, 0, 0, 0.7);
+}
+
+.reelVideo {
+  display: block;
+  width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  background: #000;
+}
+
+.reelModalClose {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.reelModalClose:hover {
+  background: rgba(214, 243, 69, 0.2);
+  color: #d6f345;
+  transform: scale(1.1);
+}

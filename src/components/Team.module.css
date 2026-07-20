@@ -1,0 +1,198 @@
+.teamSection {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  position: relative;
+}
+
+.teamSubtitle {
+  text-align: center;
+  color: #a3a3a3;
+  font-size: 1.1rem;
+  max-width: 520px;
+  margin: -2rem auto 4rem auto;
+  line-height: 1.6;
+}
+
+/* ── Grid ─────────────────────────────────────────────────────── */
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Card Link Wrapper ─────────────────────────────────────────── */
+.teamCardLink {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ── Card ─────────────────────────────────────────────────────── */
+.teamCard {
+  position: relative;
+  background: rgba(20, 20, 20, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 24px;
+  padding: 2rem 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  overflow: hidden;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.teamCard:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
+}
+
+/* Thin coloured accent strip at the very top */
+.teamCardAccent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 24px 24px 0 0;
+  opacity: 0.8;
+}
+
+/* ── Avatar ───────────────────────────────────────────────────── */
+.teamAvatarWrapper {
+  position: relative;
+  margin-bottom: 0.75rem;
+}
+
+.teamAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.4s ease;
+}
+
+.teamCard:hover .teamAvatar {
+  transform: scale(1.05);
+}
+
+.teamInitials {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.teamAvatarGlow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  opacity: 0;
+  filter: blur(20px);
+  transition: opacity 0.4s ease;
+  z-index: 0;
+}
+
+.teamCard:hover .teamAvatarGlow {
+  opacity: 0.25;
+}
+
+/* ── Text ─────────────────────────────────────────────────────── */
+.teamName {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 0.25rem;
+}
+
+.teamRole {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.teamBio {
+  color: #737373;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-top: 0.5rem;
+}
+
+/* ── Socials ──────────────────────────────────────────────────── */
+.teamSocials {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.teamSocialBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #737373;
+  transition: all 0.3s ease;
+}
+
+.teamSocialBtn:hover {
+  color: var(--hover-color, #d6f345);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--hover-color, #d6f345);
+  transform: translateY(-2px);
+}
+
+/* ── View Profile Button ──────────────────────────────────────── */
+.teamViewBtn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 30px;
+  border: 1px solid;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  letter-spacing: 0.03em;
+  transition: all 0.3s ease;
+  opacity: 0.7;
+}
+
+.teamCardLink:hover .teamViewBtn {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* ── Responsive ───────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .teamSubtitle {
+    font-size: 0.95rem;
+  }
+}
