@@ -1,12 +1,13 @@
 'use client';
 
+import { ReactElement } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { ServiceData } from '../servicesData';
 
 // ─── Cartoon SVG illustrations per service ──────────────────────────────────
-const illustrations: Record<string, JSX.Element> = {
+const illustrations: Record<string, ReactElement> = {
   'video-editing': (
     <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
       <defs>
@@ -295,9 +296,11 @@ const illustrations: Record<string, JSX.Element> = {
       {/* Generating Content Blocks */}
       <motion.g initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.8 }}>
         <motion.rect x="25" y="155" width="110" height="6" rx="3" fill="#3b82f6" opacity="0.6"
-          initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ repeat: Infinity, duration: 2, originX: 0 }} />
+          style={{ originX: 0 }}
+          initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ repeat: Infinity, duration: 2 }} />
         <motion.rect x="25" y="165" width="140" height="6" rx="3" fill="#10b981" opacity="0.6"
-          initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ repeat: Infinity, duration: 2.5, delay: 0.5, originX: 0 }} />
+          style={{ originX: 0 }}
+          initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ repeat: Infinity, duration: 2.5, delay: 0.5 }} />
       </motion.g>
     </svg>
   ),

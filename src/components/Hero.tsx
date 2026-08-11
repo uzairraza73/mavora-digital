@@ -134,11 +134,14 @@ export default function Hero() {
                 onClick={() => setReelOpen(true)}
                 aria-label="Play showreel"
               >
-                <Image
-                  src="/1.png"
-                  alt="Showreel thumbnail"
-                  fill
+                <video
+                  src="/hero session video.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
                   className={styles.heroVideoThumb}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 />
                 <div className={styles.heroVideoOverlay} />
                 <div className={styles.heroPlayIcon}>
@@ -250,7 +253,7 @@ export default function Hero() {
               </button>
               <video
                 className={styles.reelVideo}
-                src="/reel.mp4"
+                src="/hero session video.mp4"
                 autoPlay
                 controls
                 playsInline

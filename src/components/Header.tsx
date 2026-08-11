@@ -9,6 +9,7 @@ const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '#about' },
   { label: 'Services', href: '#services' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Team', href: '#team' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -82,9 +83,6 @@ export default function Header() {
           {navLinks.map((link) => (
             <a key={link.label} href={link.href} className={styles.navLink}>
               {link.label}
-              {link.hasDropdown && (
-                <ChevronDown size={14} className={styles.navChevron} />
-              )}
             </a>
           ))}
         </nav>
